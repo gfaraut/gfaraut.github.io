@@ -1,0 +1,394 @@
+[
+  {
+    "objectID": "team.html",
+    "href": "team.html",
+    "title": "Supervision",
+    "section": "",
+    "text": "Prospective students. I regularly supervise MSc internships and PhD theses on Discrete Event Systems, behavior identification, digital twins and healthcare applications. Motivated students are welcome to contact me with a CV and their transcripts, even when no position is currently advertised."
+  },
+  {
+    "objectID": "team.html#current-phd-students",
+    "href": "team.html#current-phd-students",
+    "title": "Supervision",
+    "section": "Current PhD students",
+    "text": "Current PhD students\n\nRomain THIBERT (2022–2026, PhD defence on 14 December 2026)\nResilient control reconfiguration of cyber-physical systems under cyber-attack by digital twin\nGuillaume BRIEUSSEL (2026–2029)\nA formal approach to the reverse engineering of timed logic systems based on programmable logic controllers\nCIFRE PhD in collaboration with EDF R&D"
+  },
+  {
+    "objectID": "team.html#past-phd-students",
+    "href": "team.html#past-phd-students",
+    "title": "Supervision",
+    "section": "Past PhD students",
+    "text": "Past PhD students\n\nPeng LV (2025, visiting PhD student, 9 months)\nMulti-agent systems, path planning, LTL model-checking, game theory, Supervisory Control Theory\nIn collaboration with Shanghai Jiao Tong University (Xiang Yin)\nYan MONIER (2021–2024)\nAdaptive identification of hybrid systems for cyber-physical system digital twins\nKevin FOUQUET (2018–2021)\nDetection of life habits evolution of frail people in a smart dwelling\nKevin VIARD (2015–2018)\nModelling and Recognition of Human Activities of Daily Living in a Smart Home\nJérémie SAIVES (2013–2016)\nBlackbox Behavioural Identification of Discrete Event Systems by Interpreted Petri Nets\nMichele ROCCOTELLI (2015, visiting PhD student, 6 months)\nAn Integrated Framework for Binary Sensor Placement and Inhabitants Location Tracking\nIn collaboration with Politecnico di Bari"
+  },
+  {
+    "objectID": "team.html#past-graduate-students-msc",
+    "href": "team.html#past-graduate-students-msc",
+    "title": "Supervision",
+    "section": "Past graduate students (MSc)",
+    "text": "Past graduate students (MSc)\n\nZoulikha HIRECHE (2026, M2 AMSS, 6 months)\nHuman activity recognition and modelling of daily-life habits at home from Wi-Fi sensing\nSalvatore MATERA (2026, visiting MSc student, 5 months)\nOptimisation of sensor deployment and detection of behavioural anomalies at home\nIn collaboration with Politecnico di Bari\nJulien VERDON (2026, M1 internship, 5 months)\nDriving style prediction and path planning from electric vehicle simulations\nIn collaboration with Politecnico di Bari (Michele Roccotelli)\nLéo-Paul DEWAELE (2025, M1 internship, 4 months)\nAutomatic activity planning based on activities of daily living and quality-of-life recommendations\nIn collaboration with Shanghai Jiao Tong University (Xiang Yin)\nEliot RENIAUD (2025, M1 internship, 4 months)\nSupervisory control with forcible events under indefinite actuator and sensor attacks\nIn collaboration with Osaka Metropolitan University (Kai Cai)\nMaxence VADOT (2025, M1 internship, 3 months)\nSimulation of a drone-assisted urban evacuation\nIn collaboration with Osaka Metropolitan University (Kai Cai)\nCharles DRAMÉ-MAIGNÉ (2024, M2 AMSS, 5 months)\nOptimizing EV routes: tailoring to driver behavior and preferences for both time and energy efficiency\nIn collaboration with Politecnico di Bari (Michele Roccotelli)\nLouis BECHU (2024, M2 AMSS, 5 months)\nDigital twins in RAMS studies for complex systems\nIn collaboration with LGM (Thibault Montigaud)\nAlvi CALAME (2024, M2 AMSS, 6 months)\nA belief-theoretic approach to robustness enhancement for multi-object tracking\nIn collaboration with EDF R&D (Tuan Dang)\nNicolas GUILLOU (2024, M1 internship, 5 months)\nDrone management and path planning\nIn collaboration with Osaka Metropolitan University (Kai Cai)\nSimon MEKSAVAN (2024, 6 months)\nHuman activity detection and recognition using AI motion detection and probabilistic finite-state automata\nRomain THIBERT (2022, 6 months)\nOptimal control reconfiguration under cyber-attack by residual techniques\nYan MONIER (2021, 6 months)\nHybrid model-based identification of complex systems\nGrazia ROSSI (2019, 6 months)\nIncremental identification of automation systems by discrete event models\nIn collaboration with University of Salerno (Francesco Basile)\nAntonio AMODEO (2019, 6 months)\nFault detection with identified discrete models applied to digital twins\nIn collaboration with University of Salerno (Francesco Basile)\nNoemi BIRGONA (2019, 6 months)\nIncremental identification of observable behaviours in automation systems\nIn collaboration with University of Salerno (Francesco Basile)\nLuigi FERRARA (2017, 6 months)\nIdentification of DES by Petri nets: discovering the unobservable behavior for diagnosis purposes\nIn collaboration with University of Salerno (Francesco Basile)\nChiara CASCONE (2017, 6 months)\nModel-based diagnosis of DES based on a fault-free Petri net\nIn collaboration with University of Salerno (Francesco Basile)\nFlorentin DELAINE (2017, 6 months)\nModélisation et validation expérimentale de la détection d’habitudes de vie dans un habitat intelligent\nAymeric LABATUT (2016, 6 months)\nDesign and intrusion detection for multi-access industrial buildings\nKevin VIARD (2015, 6 months)\nActivities of daily living deviation detection by inhabitant localization\nClément PIANON (2014, 6 months)\nBenchmark of discrete models to detect deviations of activities of daily living\nJérémie SAIVES (2013, 6 months)\nActivity of daily living design by binary sensors\nAntoine BUTEZ (2012, 6 months)\nSmart home control by Supervisory Control Theory"
+  },
+  {
+    "objectID": "team.html#past-undergraduate-students",
+    "href": "team.html#past-undergraduate-students",
+    "title": "Supervision",
+    "section": "Past undergraduate students",
+    "text": "Past undergraduate students\n\nDuc Hung NGUYEN (2024, 3 months)\nIdentification: language-based exact controller synthesis for Discrete Event Systems"
+  },
+  {
+    "objectID": "service.html",
+    "href": "service.html",
+    "title": "Professional service",
+    "section": "",
+    "text": "Editorial and committee work, PhD committees, invited talks, and collective responsibilities. Teaching responsibilities are listed on the Teaching page."
+  },
+  {
+    "objectID": "service.html#phd-committees",
+    "href": "service.html#phd-committees",
+    "title": "Professional service",
+    "section": "PhD committees",
+    "text": "PhD committees\n\nCyril BACQUET (2026, Université de Lorraine, ERPI, reviewer)\nExecutable model-based requirements engineering (eMBRE) for design verification and requirements validation in early development phases\nKhalid HAMADA (2026, Aix-Marseille Université, LIS, examiner)\nConstrained synchronizing sequences in synchronized Petri nets with outputs: application to cyber-physical systems under attack\nDimitri RENARD (2025, Université de Reims Champagne-Ardenne, CReSTIC, reviewer)\nDesign methodologies for safe controllers adapted to digital twin services\nIbis VELASQUEZ CANIZALES (2025, INSA Toulouse, LAAS-CNRS, examiner)\nFrom model-based to data-driven diagnosis of max-plus linear systems\nImane BOUHALI (2025, INSA Centre Val de Loire, PRISME, reviewer)\nDesign of a multi-physics architecture for the digital twin of an aircraft passenger seat test bench\nSofia HUȘTIU (2025, University of Zaragoza and Gheorghe Asachi Technical University of Iași, reviewer and jury member)\nTemporal logic objectives in high-level path planning: discrete-event-based conceptual framework\nWasim AHMED MOHAMMED ALI (2024, Politecnico di Bari, external referee)\nDigital twin and security solutions for intelligent transportation systems\nTom RANGER (2023, Université de Reims Champagne-Ardenne, CReSTIC, reviewer)\nAlgebraic synthesis and logic filter approach for the control of cyber-physical manufacturing systems\nFabio PARISI (2022, Politecnico di Bari, external referee)\nAutomation and information approaches to support maintenance and production management in the construction industry\nSahar MOHAJERANI (2015, Chalmers University of Technology, committee member)\nOn compositional approaches for discrete event systems verification and synthesis\nJing YANG (2013, IFSTTAR, examiner)\nFormal specification and testing of COTS-based on-board railway control architectures"
+  },
+  {
+    "objectID": "service.html#invited-talks-research-visits",
+    "href": "service.html#invited-talks-research-visits",
+    "title": "Professional service",
+    "section": "Invited talks & research visits",
+    "text": "Invited talks & research visits\n\n2025 — Plenary talk, 2nd International Conference on Artificial Intelligence and Information (ICAI 2025), Xidian University, Xi’an, China\nIdentification of Discrete Event Systems: from models to digital twins\n2023 — One-week visit to the University of Zaragoza, Spain, to set up the VALIDATOR collaboration and present the research of LURPA\n2022 — Invited talk presenting the habilitation (HDR) work, SAGIP 2022 congress, Biarritz\nContribution to the discovery of the behaviour of dynamic systems through discrete event systems\n2017 — Talk at the 10th Farman day, Institut Farman, Cachan\nDetection of daily-life activities based on probabilistic automata\n2008–2009 — Research scholar in the Discrete Event Systems group of the University of Michigan, Ann Arbor, USA"
+  },
+  {
+    "objectID": "service.html#editorial-program-committees",
+    "href": "service.html#editorial-program-committees",
+    "title": "Professional service",
+    "section": "Editorial & program committees",
+    "text": "Editorial & program committees\n\nAssociate Editor, IEEE Transactions on Automation Science and Engineering (T-ASE), 2022–2025\nAssociate Editor, J3eA — Journal sur l’enseignement des sciences et technologies de l’information et des systèmes, since 2024\nAssociate Editor for IEEE CASE and IEEE SMC, on behalf of the Technical Committee on Automation in Health Care Management, 2016–2025\nGuest Editor, Special Issue on Automation Science and Engineering for Smart and Interconnected Healthcare Delivery Systems, IEEE T-ASE, vol. 16, no. 1, 2019\nInternational Program Committee, IFAC Workshop on Discrete Event Systems (WODES), since 2024\nReviewer for journals — IEEE Transactions on Automatic Control, IEEE T-ASE, IEEE Control Systems Letters, Discrete Event Dynamic Systems, Journal of Manufacturing Systems, ASME Journal of Manufacturing Science and Engineering, Personal and Ubiquitous Computing, JESA, MDPI Machines and Applied Sciences — and conferences — IEEE CDC, IEEE/RSJ IROS, IFAC World Congress, IFAC INCOM, MED, MSR"
+  },
+  {
+    "objectID": "service.html#event-organisation",
+    "href": "service.html#event-organisation",
+    "title": "Professional service",
+    "section": "Event organisation",
+    "text": "Event organisation\n\nTeaching team and program committee, French school on Discrete Event Systems (École SED) of the SAGIP technical committee on DES, 2024 and 2025 — lectures at the 1st edition (Nancy, January 2024) on the general introduction to Discrete Event Systems and on algebraic synthesis (with Bernard Riera)\nOrganiser, Club EEA thematic day Automatique et Santé (control and health), ENSAM Paris, October 2019\nCo-organiser, with Cristian Mahulea (University of Zaragoza), of the 2nd Workshop on Models and Methods for Hospital Management and Planning, IEEE ETFA 2016, Berlin\nCo-organiser, with Nacim Ramdani (Université d’Orléans), of the special session Automation Paradigms, Methods and Technologies for Ambient Assisted Living, IEEE CASE 2015, Gothenburg\nCo-organiser, with the co-chairs of the Technical Committee on Automation in Health Care Management, of the special sessions Automation in Health Care Management, IEEE CASE 2014, Taipei\nNational Organizing Committee, 12th IFAC Workshop on Discrete Event Systems (WODES’14), Cachan, May 2014"
+  },
+  {
+    "objectID": "service.html#scientific-communities",
+    "href": "service.html#scientific-communities",
+    "title": "Professional service",
+    "section": "Scientific communities",
+    "text": "Scientific communities\n\nFounding co-chair, Technical Committee on Automation in Health Care Management, IEEE Robotics and Automation Society, 2013–2025\nSecretary of the Control section of the Club EEA, since 2022\nMember of the Discrete Event Systems working group (GT SED) of the GDR MACS, and of SAGIP"
+  },
+  {
+    "objectID": "service.html#evaluation-expertise",
+    "href": "service.html#evaluation-expertise",
+    "title": "Professional service",
+    "section": "Evaluation & expertise",
+    "text": "Evaluation & expertise\n\nReviewer of research proposals and grant applications since 2019 — ANR, ANRT (CIFRE), European Science Foundation (for Région Grand Est and FWO), Fulbright, Eiffel scholarships, Paris-Saclay University (IDEX, Graduate School SIS), Normandie Université, Aix-Marseille Université, Université de Reims Champagne-Ardenne"
+  },
+  {
+    "objectID": "service.html#institutional-responsibilities",
+    "href": "service.html#institutional-responsibilities",
+    "title": "Professional service",
+    "section": "Institutional responsibilities",
+    "text": "Institutional responsibilities\n\nHead of international relations, LURPA, since 2026\nAppointed member of the LURPA Laboratory Council, 2019–2024 and since 2026\nHead of the research theme Dependability and Performance of Cyber-Physical Systems, LURPA, 2022–2025\nErasmus+ coordinator for ENS Paris-Saclay with the University of Zaragoza, Politecnico di Bari and the University of Porto, since 2016\nElected member of the National Council of Universities (CNU), section 61 — computer engineering, control and signal processing: full member 2019–2022, substitute member since 2024\nMember of the Supervisory Board of the Henri Dunant Hospital (French Red Cross), Paris, 2018–2021"
+  },
+  {
+    "objectID": "research/detection.html",
+    "href": "research/detection.html",
+    "title": "Deviation detection & characterization",
+    "section": "",
+    "text": "Research loop\n  A Human-Cyber-Physical-Social System is controlled to meet its requirements. Its digital twin is built by dynamic identification (theme 1). Comparing the system with its twin detects deviations, which are characterized (theme 2): digital twin update, fault and cyber-attack detection, explainability of deviations, understandable communication, reverse engineering, behavior equivalence and, as a perspective, the mental workload of a human assessed with a human digital twin. These results feed the resilient control of the system (theme 3).\n\n  \n    \n      \n    \n    \n      \n    \n    \n      \n    \n    \n      \n    \n    \n      \n    \n    \n      \n      \n      \n      \n      \n      \n    \n  \n\n  \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n  \n  \n    \n    \n    \n  \n\n  \n  \n    \n    \n  \n  Requirements\n\n  \n  Human-Cyber-Physical-Social System\n  (physical asset)\n  \n  \n\n  \n  Objectives:\n  performance & frugality\n\n  \n  \n  \n  \n  \n  Digital twin\n  (digital asset)\n\n  \n  Cyber-resilience of critical systems\n  \n  \n    \n    \n    \n    \n    \n    \n    \n  \n  \n    Digital twin update\n    Fault & cyber-attack detection\n    Explainability of deviations\n    Understandable communication\n    Reverse engineering\n    Behavior equivalence\n    Human mental workload (perspective)\n  \n\n  \n  \n    3 · Resilient control\n    \n    \n    \n    Resilient control\n    \n    \n      \n      \n      \n      \n      \n      \n      \n      \n      \n    \n    \n    3\n  \n\n  \n  \n    1 · Dynamic identification\n    \n    \n    \n    1\n    Dynamic identification\n  \n\n  \n  \n    2 · Deviation detection & characterization\n    \n    \n    \n    \n    \n    +\n    −\n    Deviation\n    detection\n    \n    \n    \n    \n    \n      \n      \n      \n      \n    \n    \n    \n    \n    2\n    Deviation characterization"
+  },
+  {
+    "objectID": "research/detection.html#the-problem",
+    "href": "research/detection.html#the-problem",
+    "title": "Deviation detection & characterization",
+    "section": "The problem",
+    "text": "The problem\nOnce a model of the expected behavior is available, comparing it with the observed behavior reveals deviations. Detecting them is only the first step: they must be characterized. Is it a fault or a cyber-attack? A sudden change, such as a fall or a short illness, or a slow drift caused by a degenerative disease or by frailty? A real anomaly, or a digital twin that no longer fits its system and must be updated?\nIn critical systems, good detection performance is not enough: decisions must be justified and deviations explained to the operator or to the medical staff. Explainability is therefore part of the characterization: interpretable discrete-event models keep this understanding while learning from data, and help explain the results of the AI methods used, so that they remain understandable. Characterized deviations also drive maintenance: corrective, but also predictive and preventive, thanks to a digital twin that can simulate and predict the behavior of its system."
+  },
+  {
+    "objectID": "research/detection.html#contributions",
+    "href": "research/detection.html#contributions",
+    "title": "Deviation detection & characterization",
+    "section": "Contributions",
+    "text": "Contributions\n\nDiagnosis of cyber-attacks in cyber-physical systems. Diagnosers built from labeled Petri nets to detect attacks between a process and its controller; timed deviation patterns, observed through residuals, to tell attacks from faults.\nDeviation detection by adaptive modeling. A software prototype that builds and updates the behavioral digital twin of a production line from its sensor and actuator signals, to detect faults and cyber-attacks early, in a form operators can interpret (ADAM project).\nBehavioral deviations of frail people at home. Detection of deviations from the requirements set by medical staff; life habits — activity durations and ordering — modeled by stochastic timed automata to detect anomalies; forecasting of activity durations to detect slow, long-term changes early and inform the medical staff.\nHome monitoring. Algorithms developed in the 5P project, industrialised by ENGIE Ineo Digital in its Smartflat product; remote patient monitoring with Wi-Fi sensing, with the start-up Zoe Care (WiFine RPM project).\nExplainability of deviations (ongoing work). Explaining the deviations that have been detected, in particular with AI methods, and turning these explanations into messages that the operator or the medical staff can understand.\n\nPerspective — assessing the mental workload of a human through a human digital twin (dashed box in the figure)."
+  },
+  {
+    "objectID": "research/detection.html#related-phd-theses-and-projects",
+    "href": "research/detection.html#related-phd-theses-and-projects",
+    "title": "Deviation detection & characterization",
+    "section": "Related PhD theses and projects",
+    "text": "Related PhD theses and projects\nPhD theses — Kevin Fouquet (2018–2021), Romain Thibert (2022–2026); see Supervision.\nProjects — ADAM, WiFine RPM, PRECAPPAQUO, Franco-Bavarian project on fault detection and activity recognition, 5P, CARNAVAL; see Projects."
+  },
+  {
+    "objectID": "research/detection.html#selected-publications",
+    "href": "research/detection.html#selected-publications",
+    "title": "Deviation detection & characterization",
+    "section": "Selected publications",
+    "text": "Selected publications\n\nCyber-Attacks Diagnosis in Discrete Event Systems using Timed Deviation Pattern Recognition — IFAC MIM, 2025. Industrial & critical systems\nModels a system prone to both faults and attacks as a nominal and a faulty timed automaton; an observer follows chains of deviations, expressed through residuals, to tell attacks from faults.\nConstruction of Model-based Diagnosis of Cyber-Attack in Cyber-Physical Systems Using Labeled Petri Nets — IEEE ETFA, 2023. PDF Industrial & critical systems\nBuilds a diagnosis model from labeled Petri nets to detect attacks between a process and its controller before they destabilize the system.\nLong-term deviation detection in human behavior — IEEE CASE, 2021. PDF Human & health\nForecasts activity durations to detect early the slow behavior changes caused by degenerative diseases, and informs the medical staff.\nModel-Based Approach for Anomaly Detection in Smart Home Inhabitant Daily Life — ACC, 2021. PDF Human & health\nModels life habits — activity durations and ordering — with stochastic timed automata, to detect behavioral changes that may be symptoms of health problems.\nActivity Discovery and Detection of Behavioral Deviations of an Inhabitant From Binary Sensors — IEEE T-ASE, 2015. PDF Human & health\nDiscovers the activities of a smart-home inhabitant by sequence mining on binary sensor events, models them as automata, and detects deviations from the requirements set by medical staff.\n\n\n← Theme 1: Dynamic identification Next theme: Resilient control →"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research addresses the modeling, analysis and supervision of complex systems, including human-cyber-physical systems, at the crossroads of computer science, control and cyber-physical systems. Discrete Event Systems are its theoretical basis. From observed data, I build interpretable behavioral models — the digital twin of a system — and use them to detect and explain deviations and to keep the system safe when they occur. The aim is to make these systems more reflexive: aware of their own capabilities, able to monitor their behavior, to detect deviations from the expected operation and to explain them in an understandable way.\nThe figure links the three themes of my research. A Human-Cyber-Physical-Social System — a production system, a critical infrastructure, a person at home — is controlled to meet its requirements and its objectives of performance and frugality. Its digital twin is built and kept up to date by dynamic identification (1). Comparing the behavior of the system with that of its twin reveals deviations, which are then characterized and explained (2): a fault, a cyber-attack, a change in daily-life habits, or a twin that no longer fits its system. These results feed the resilient control of the system (3). Identification and behavior equivalence also support the reverse engineering of legacy systems. The dashed box, assessing the mental workload of a human through a human digital twin, is a perspective. Each block of the figure leads to the page of its theme."
+  },
+  {
+    "objectID": "research.html#identification",
+    "href": "research.html#identification",
+    "title": "Research",
+    "section": "1 Dynamic identification",
+    "text": "1 Dynamic identification\nBuilding the digital twin of an existing system from the observation of its inputs and outputs, when no model is available: legacy systems without documentation, systems too complex to be modeled by hand, human behavior. The twin — automata, interpreted Petri nets, hybrid or probabilistic automata — must be faithful to the observed behavior, readable, and updated over time as the system ages or is reconfigured. It is the core of the other themes: verification, deviation detection, explainability, behavior equivalence, control. It also supports the reverse engineering of legacy control systems, for instance PLC-based systems in the energy sector, and models the daily habits of a person or a clinical pathway.\nRead more →"
+  },
+  {
+    "objectID": "research.html#detection",
+    "href": "research.html#detection",
+    "title": "Research",
+    "section": "2 Deviation detection & characterization",
+    "text": "2 Deviation detection & characterization\nComparing the observed behavior with the behavior predicted by the digital twin to detect deviations, then characterizing them: a fault or a cyber-attack, a sudden event such as a fall or a slow drift caused by a disease, a twin that must be updated. Detection is only a first step. Explainability of the deviations, AI methods combined with interpretable models, and understandability of the results for the operator or the medical staff allow them to act early, including through maintenance: corrective, but also predictive and preventive thanks to the digital twin.\nRead more →"
+  },
+  {
+    "objectID": "research.html#control",
+    "href": "research.html#control",
+    "title": "Research",
+    "section": "3 Resilient control",
+    "text": "3 Resilient control\nSynthesizing controllers that keep the system within its requirements, building on Supervisory Control Theory and on the digital twin. Resilience is understood broadly: controlling very complex systems with today’s performance criteria, such as frugality; multi-robot path planning with temporal logics, for teams of robots or drones; keeping the system in operational condition when faults occur, through maintenance, repair and control reconfiguration; and attack-resilient supervisory control, which withstands attacks on actuators and sensors, for the cybersecurity of critical systems.\nRead more →"
+  },
+  {
+    "objectID": "research.html#application-fields",
+    "href": "research.html#application-fields",
+    "title": "Research",
+    "section": "Application fields",
+    "text": "Application fields\nThe same discrete-event models and methods serve two families of systems. On the theme pages, a tag beside each selected publication gives its field.\n\nIndustrial & critical systems — manufacturing systems and their controllers, legacy PLC-based systems to be reverse-engineered (for instance in the energy sector), cyber-physical systems exposed to faults and cyber-attacks, in the spirit of Industry 4.0 and 5.0.\nHuman & health — daily-life habits of frail and older people in smart homes (Ambient Assisted Living), remote patient monitoring, clinical pathways in hospitals.\n\n\nWorking together. I welcome collaborations with industrial and academic partners on these themes — joint research projects, CIFRE PhDs, internships — for instance on the reverse engineering and digital twins of legacy control systems, the cyber-resilience of PLC-controlled and other critical systems, or the monitoring of people at home. Contact me."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Research projects",
+    "section": "",
+    "text": "I take part in the following collaborative research projects, funded by national, international and local programmes, with academic and industrial partners."
+  },
+  {
+    "objectID": "projects.html#current-projects",
+    "href": "projects.html#current-projects",
+    "title": "Research projects",
+    "section": "Current projects",
+    "text": "Current projects\n\nOPTIMA-DTMS — Optimal Maintenance of Systemic Digital Twins of Manufacturing Systems (2026–2030)\nANR PRCE · LURPA (coord.), Systemic Intelligence Group · budget 497.6 k€\nMethods and tools to update the digital twin of a production system when the system evolves, at a cost far below that of its initial design.\nCHAAT — Concurrency and Higher-dimensional Automata: Applications and Theory (2026–2030)\nANR PRC · LMF (coord.), LRE (EPITA), IRIF, LIX (École polytechnique), SAMOVAR (Télécom SudParis) · budget 672.5 k€\nTheory and tools for higher-dimensional automata, a model of non-interleaving concurrency, with applications to verification and concurrent controllers.\nReverse engineering of PLC-based systems — CIFRE PhD with EDF R&D (2026–2029)\nANRT CIFRE · EDF R&D, LURPA\nA formal approach to the reverse engineering of timed logic systems based on programmable logic controllers.\nADAM — Automatic behaviour deviation detection by adaptive modelling (2025–2026)\nParis-Saclay University, Poc in Labs prematuration programme (IDEX) · LURPA · budget 80 k€\nSoftware that automatically builds and updates a behavioural digital twin of a production line from its sensor and actuator signals, to detect faults and cyber-attacks early in a form operators can interpret. It builds on the PhD work of Yan Monier, co-leader of the project, who received the 2026 i-PhD award (French Ministry of Research and Bpifrance) for ADAM.\nWiFine RPM — Remote patient monitoring with Wi-Fi sensing (2025–2027)\nSATT Paris-Saclay maturation programme · CentraleSupélec, MICS (coord.), LURPA, Zoe Care\nTurning ordinary Wi-Fi devices into sensors that recognise movements, locate people and measure breathing at home, for remote medical monitoring. The technology is developed with Zoe Care, a start-up from CentraleSupélec research whose first product, Zoe Fall, detects falls of older people from Wi-Fi waves."
+  },
+  {
+    "objectID": "projects.html#past-projects",
+    "href": "projects.html#past-projects",
+    "title": "Research projects",
+    "section": "Past projects",
+    "text": "Past projects\n\nVALIDATOR — Evaluation and optimization of clinical pathways using formal methods (2022–2024)\nSpanish State Research Agency (AEI), Ecological and Digital Transition programme · University of Zaragoza (coord.), Clinical Hospital of Zaragoza, Paris-Saclay University, University of Cagliari · budget 115 k€\nPetri net models of clinical pathways, built with the physicians of the Clinical Hospital of Zaragoza, to evaluate them and shorten hospital stays.\nPRECAPPAQUO — Preventing depressive disorders through everyday gestures with a communicating patch sensor (2020–2021)\nLabex LaSIPS · GEEPS (coord.), LURPA, C2N\nExoman — Towards exoskeleton-human symbiosis: investigating how humans interact with an upper-limb robotic exoskeleton (2019–2024)\nANR · CIAMS (coord.), CEA List, ISIR, LURPA · budget 562.9 k€\nProMAut — Process Mining and System Identification in Automatic Control (2019–2020)\nInstitut Farman (FR CNRS 3311) · LURPA, LSV\nFranco-Bavarian project — Artificial Intelligence techniques for fault detection and activity recognition in the context of Ambient Assisted Living (2017–2019)\nBavarian-French University Cooperation Centre (BFHZ-CCUFB) · LURPA, Technical University of Munich\nITSCABA — Identification of a task supervised by ambient binary sensors (2017–2018)\nInstitut Farman (FR CNRS 3311) · LURPA, CMLA\n5P — Personalised participatory prevention pathway (2016–2020)\nCGSS La Réunion, IDEX Sorbonne Paris Cité · Cognac-G and IRD (coord.), CMLA, LURPA, CHU La Réunion, CCAS La Réunion, SATT IdF Innov, ENGIE Ineo Digital\nAssessing the mobility of frail people to personalise their care pathway; the home-monitoring algorithms developed in the project were industrialised by ENGIE Ineo Digital in its Smartflat product.\nCARNAVAL — Ambient sensors for activity recognition and monitoring at the Val-de-Grâce hospital (2016–2017)\nInstitut Farman (FR CNRS 3311) · LURPA, CMLA"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Professor Control Theory and Behavior Identification ENS Paris-Saclay – Paris-Saclay University Automated Production Research Laboratory (LURPA)\nAddress: 4 av. des Sciences, 91190 Gif-sur-Yvette, France Email: gregory.faraut+pages@ens-paris-saclay.fr\n\n\n\n\n2022: HDR (Habilitation to Lead Research) in Computer Science, Paris-Saclay University, France\n2010: PhD, Computer Science and Electrical Engineering, INSA Lyon, France\n2006: MS, Computer Engineering and Electrical Engineering, Nice Sophia Antipolis University, France\n2004: BS, Electrical Engineering and Signal Processing, Nice Sophia Antipolis University, France\n\n\n\n\n\n\n2022 - Present: Full Professor, ENS Paris-Saclay, LURPA, Gif-sur-Yvette, France\n2011 - 2022: Associate Professor, ENS Cachan, LURPA, Cachan, France\n2009 - 2011: Assistant Professor, AMPERE Lab, INSA Lyon, France\n2008 - 2009: Research Scholar, University of Michigan, Ann Arbor, MI, USA\n\n\n\n\n\n\nSynthesis of discrete controllers for Discrete Event Systems (DES)\nDigital Twin & Behavioral Equivalence\nBehavior Identification of Complex Systems\nHealthcare Systems & Ambient Assisted Living (AAL) Modeling\n\n\n\n\n\nEditorial and program committees, PhD committees, invited talks, evaluation work and collective responsibilities are listed on the Professional service page; teaching responsibilities on the Teaching page.\n\n\n\n\n\nFirst-aid instructor, training students and staff of ENS Paris-Saclay, since 2018"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "2022: HDR (Habilitation to Lead Research) in Computer Science, Paris-Saclay University, France\n2010: PhD, Computer Science and Electrical Engineering, INSA Lyon, France\n2006: MS, Computer Engineering and Electrical Engineering, Nice Sophia Antipolis University, France\n2004: BS, Electrical Engineering and Signal Processing, Nice Sophia Antipolis University, France"
+  },
+  {
+    "objectID": "cv.html#positions",
+    "href": "cv.html#positions",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "2022 - Present: Full Professor, ENS Paris-Saclay, LURPA, Gif-sur-Yvette, France\n2011 - 2022: Associate Professor, ENS Cachan, LURPA, Cachan, France\n2009 - 2011: Assistant Professor, AMPERE Lab, INSA Lyon, France\n2008 - 2009: Research Scholar, University of Michigan, Ann Arbor, MI, USA"
+  },
+  {
+    "objectID": "cv.html#research-interests",
+    "href": "cv.html#research-interests",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Synthesis of discrete controllers for Discrete Event Systems (DES)\nDigital Twin & Behavioral Equivalence\nBehavior Identification of Complex Systems\nHealthcare Systems & Ambient Assisted Living (AAL) Modeling"
+  },
+  {
+    "objectID": "cv.html#professional-activities",
+    "href": "cv.html#professional-activities",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Editorial and program committees, PhD committees, invited talks, evaluation work and collective responsibilities are listed on the Professional service page; teaching responsibilities on the Teaching page."
+  },
+  {
+    "objectID": "cv.html#other-activities",
+    "href": "cv.html#other-activities",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "First-aid instructor, training students and staff of ENS Paris-Saclay, since 2018"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "You can contact me by email.\n\n\nGregory Faraut\nENS Paris-Saclay — LURPA\n4 avenue des Sciences\n91190 Gif-sur-Yvette, France\nGoogle Maps\n\n\nOffice: MV75\nTel: +33 1 81 87 51 28"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Gregory Faraut",
+    "section": "",
+    "text": "Gregory Faraut\nProfessor · ENS Paris-Saclay · Paris-Saclay University\n Email  HAL  ORCID  LURPA\n\n  \n\n\n\nFull professor at ENS Paris-Saclay (Paris-Saclay University), member of the LURPA laboratory and teacher in the Mechanical Engineering Department.\n\n\nDiscrete Event Systems\nBehavior identification\nHuman-Cyber-Physical Systems\nCybersecurity\nResilient control\nDigital twins\nHybrid automata\nPetri nets\n\n\n\n\n\nGregory Faraut is a Full Professor at ENS Paris-Saclay (Paris-Saclay University). At the LURPA laboratory, he is in charge of research on the dependability and performance of Cyber-Physical Production Systems (CPPS), especially through Discrete Event Systems. He builds faithful, up-to-date digital twins of complex systems from their observed behavior, and uses them to detect, explain and respond to deviations: faults, cyber-attacks or changes in human behavior. His work combines formal models — automata, Petri nets, hybrid automata — with machine learning. Its applications range from manufacturing systems and the reverse engineering of legacy PLC-based control systems to the home monitoring of frail people and hospital clinical pathways.\nHe received his PhD from INSA Lyon in 2010, after a stay as a research scholar at the University of Michigan, and his habilitation (HDR) from Paris-Saclay University in 2022. He was an Associate Professor at ENS Cachan, then ENS Paris-Saclay, from 2011 to 2022. He works with universities in Spain, Italy, Japan and China, and with industry, from EDF R&D to start-ups. He was Associate Editor of the IEEE Transactions on Automation Science and Engineering (2022–2025) and founding co-chair of the IEEE RAS Technical Committee on Automation in Health Care Management (2013–2025), and, since 2024, heads the Master’s programme in Complex Systems Engineering of Paris-Saclay University.\n\n Copy the biosketch"
+  },
+  {
+    "objectID": "index.html#biosketch",
+    "href": "index.html#biosketch",
+    "title": "Gregory Faraut",
+    "section": "",
+    "text": "Gregory Faraut is a Full Professor at ENS Paris-Saclay (Paris-Saclay University). At the LURPA laboratory, he is in charge of research on the dependability and performance of Cyber-Physical Production Systems (CPPS), especially through Discrete Event Systems. He builds faithful, up-to-date digital twins of complex systems from their observed behavior, and uses them to detect, explain and respond to deviations: faults, cyber-attacks or changes in human behavior. His work combines formal models — automata, Petri nets, hybrid automata — with machine learning. Its applications range from manufacturing systems and the reverse engineering of legacy PLC-based control systems to the home monitoring of frail people and hospital clinical pathways.\nHe received his PhD from INSA Lyon in 2010, after a stay as a research scholar at the University of Michigan, and his habilitation (HDR) from Paris-Saclay University in 2022. He was an Associate Professor at ENS Cachan, then ENS Paris-Saclay, from 2011 to 2022. He works with universities in Spain, Italy, Japan and China, and with industry, from EDF R&D to start-ups. He was Associate Editor of the IEEE Transactions on Automation Science and Engineering (2022–2025) and founding co-chair of the IEEE RAS Technical Committee on Automation in Health Care Management (2013–2025), and, since 2024, heads the Master’s programme in Complex Systems Engineering of Paris-Saclay University.\n\n Copy the biosketch"
+  },
+  {
+    "objectID": "index.html#research-themes",
+    "href": "index.html#research-themes",
+    "title": "Gregory Faraut",
+    "section": "Research themes",
+    "text": "Research themes\n\n\n\n  Research loop\n  A Human-Cyber-Physical-Social System is controlled to meet its requirements. Its digital twin is built by dynamic identification (theme 1). Comparing the system with its twin detects deviations, which are characterized (theme 2): digital twin update, fault and cyber-attack detection, explainability of deviations, understandable communication, reverse engineering, behavior equivalence and, as a perspective, the mental workload of a human assessed with a human digital twin. These results feed the resilient control of the system (theme 3).\n\n  \n    \n      \n    \n    \n      \n    \n    \n      \n    \n    \n      \n    \n    \n      \n    \n    \n      \n      \n      \n      \n      \n      \n    \n  \n\n  \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n  \n  \n    \n    \n    \n  \n\n  \n  \n    \n    \n  \n  Requirements\n\n  \n  Human-Cyber-Physical-Social System\n  (physical asset)\n  \n  \n\n  \n  Objectives:\n  performance & frugality\n\n  \n  \n  \n  \n  \n  Digital twin\n  (digital asset)\n\n  \n  Cyber-resilience of critical systems\n  \n  \n    \n    \n    \n    \n    \n    \n    \n  \n  \n    Digital twin update\n    Fault & cyber-attack detection\n    Explainability of deviations\n    Understandable communication\n    Reverse engineering\n    Behavior equivalence\n    Human mental workload (perspective)\n  \n\n  \n  \n    3 · Resilient control\n    \n    \n    \n    Resilient control\n    \n    \n      \n      \n      \n      \n      \n      \n      \n      \n      \n    \n    \n    3\n  \n\n  \n  \n    1 · Dynamic identification\n    \n    \n    \n    1\n    Dynamic identification\n  \n\n  \n  \n    2 · Deviation detection & characterization\n    \n    \n    \n    \n    \n    +\n    −\n    Deviation\n    detection\n    \n    \n    \n    \n    \n      \n      \n      \n      \n    \n    \n    \n    \n    2\n    Deviation characterization\n  \n\n\n\n\n\n1 Dynamic identification\nBuilding a faithful digital twin of a system from its observed behavior, kept up to date over time — also for reverse engineering.\n\n\n2 Deviation detection & characterization\nDetecting and explaining faults, cyber-attacks and changes in human behavior, up to predictive maintenance.\n\n\n3 Resilient control\nControlling complex systems with performance and frugality, planning multi-robot paths, and staying operational under faults and cyber-attacks.\n\nOverview of my research →"
+  },
+  {
+    "objectID": "index.html#recent-publications",
+    "href": "index.html#recent-publications",
+    "title": "Gregory Faraut",
+    "section": "Recent publications",
+    "text": "Recent publications\n\n\n\n\n\n  2026 · Conference papers\n  Interpreted Higher-Dimensional Automata for Concurrent Discrete-Event Control\n  International Workshop on Discrete Event Systems\n\n\n\n  2026 · Conference papers\n  Automatic Activity Planning Based on Activity Daily Living and Quality of Life Recommendations\n  International Workshop on Discrete Event Systems\n\n\n\n  2026 · Journal articles\n  Supervisory Control Under Indefinite Actuator and Sensor Attacks: Prescribed Resilience\n  IEEE Transactions on Automatic Control\n\n\n\nNo matching items\n\nAll publications →"
+  },
+  {
+    "objectID": "index.html#past-positions",
+    "href": "index.html#past-positions",
+    "title": "Gregory Faraut",
+    "section": "Past positions",
+    "text": "Past positions\n\n2011–2022 — Associate Professor at LURPA (ISA team), ENS Cachan / ENS Paris-Saclay\n2009–2011 — ATER (Assistant Professor), Ampère Lab, Discrete Event Systems team, INSA Lyon\nPhD — Safe mode switching for discrete-event systems, Ampère Lab, supervised by Eric Niel and Laurent Piétrac"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "This list is updated automatically from the HAL open archive, where most papers can be downloaded freely, and from OpenAlex for the most recent ones. See also my ORCID record.\n\nOn research assessment. In line with the San Francisco Declaration on Research Assessment (DORA), signed by Université Paris-Saclay in 2022, this site shows no journal-based metrics (impact factors, journal rankings) nor citation counts: each work should be judged on its own content. The main contribution of selected papers is summarized on the Research page.\n\n\n\n    \n      \n      \n    \n\n\n\n\n  2026\n  \n    Interpreted Higher-Dimensional Automata for Concurrent Discrete-Event Control\n    Dylan Bellier, Gregory Faraut, Yan Monier, Philipp Schlehuber-Caissier\n    International Workshop on Discrete Event Systems, pp. 187–192, 2026.\n    \n      Conference papers\n      \n      \n      DOI\n      \n    \n  \n\n\n\n  2026\n  \n    Automatic Activity Planning Based on Activity Daily Living and Quality of Life Recommendations\n    Léo-Paul Dewaele, Gregory Faraut, Xiang Yin\n    International Workshop on Discrete Event Systems, pp. 73–78, 2026.\n    \n      Conference papers\n      \n      \n      DOI\n      \n    \n  \n\n\n\n  2026\n  \n    Supervisory Control Under Indefinite Actuator and Sensor Attacks: Prescribed Resilience\n    Shoma Matsui, Julien Bourgain-Wilbal, Yudai Saito, Ziyue Ma, Gregory Faraut, Kai Cai, Karen Rudie\n    IEEE Transactions on Automatic Control, vol. 71, no. 8, pp. 5001–5016, 2026.\n    \n      Journal articles\n      \n      \n      DOI\n      \n    \n  \n\n\n\n  2025\n  \n    Counting Time Temporal Logic for Multi-Robot Path Planning in Finite Horizons\n    Peng Lv, Shaoyuan Li, Cristian Mahulea, Bruno Denis, Gregory Faraut, Xiang Yin\n    IEEE Transactions on Automation Science and Engineering, vol. 23, pp. 3145–3155, 2025.\n    \n      Journal articles\n      \n      \n      DOI\n      \n    \n  \n\n\n\n  2025\n  \n    Probabilistic timed Petri nets for clinical pathway design and analysis: a case study\n    Manon Le Moigne, Cristian Mahulea, Gregory Faraut, Simona Bernardi, Jorge Albareda, Lidia Castán Bellido\n    Discrete Event Dynamic Systems, vol. 35, no. 3, pp. 205–231, 2025.\n    \n      Journal articles\n      \n      \n      DOI\n      \n    \n  \n\n\n\n  2025\n  \n    Cyber-Attacks Diagnosis in Discrete Event Systems using Timed Deviation Pattern Recognition\n    Romain Thibert, Gregory Faraut\n    11th IFAC Conference on Manufacturing Modelling, Management and Control (MIM'2025), Jun 2025, Trondheim, Norway. pp.2058-2063.\n    \n      Conference papers\n      \n      PDF\n      DOI\n      HAL\n    \n  \n\n\n\n  2024\n  \n    A new global optimization for hybrid automaton Identification\n    Yan Monier, Bruno Denis, Gregory Faraut, Nabil Anwer\n    17th Workshop on Discrete Event Systems (WODES'24), Apr 2024, Rio de Janeiro, France. pp.252-257.\n    \n      Conference papers\n      \n      PDF\n      DOI\n      HAL\n    \n  \n\n\n\n  2024\n  \n    Optimizing Clinical Pathways: A Probabilistic Time Petri Net Approach\n    T. Le Moigne, Cristian Mahulea, Gregory Faraut\n    IFAC-PapersOnLine, vol. 58, no. 1, pp. 96–101, 2024.\n    \n      Conference papers\n      \n      \n      DOI\n      \n    \n  \n\n\n\n  2023\n  \n    Identification de système à un automate hybride - revue des travaux récents\n    Yan Monier, Bruno Denis, Gregory Faraut, Nabil Anwer\n    Modélisation des Systèmes Réactifs (MSR'23), CNRS, Nov 2023, Toulouse, France.\n    \n      Conference papers\n      \n      PDF\n      \n      HAL\n    \n  \n\n\n\n  2023\n  \n    Construction of Model-based Diagnosis of Cyber-Attack in Cyber-Physical Systems Using Labeled Petri Nets\n    Romain Thibert, Gregory Faraut, Saïd Amari\n    2023 IEEE 28th International Conference on Emerging Technologies and Factory Automation (ETFA), Sep 2023, Sinaïa, Romania. pp.1-6.\n    \n      Conference papers\n      \n      PDF\n      DOI\n      HAL\n    \n  \n\n\n\n  2023\n  \n    Inferring Moore Machine for Adaptive Online Hybrid Automaton Identification\n    Yan Monier, Gregory Faraut, Bruno Denis, Nabil Anwer\n    IFAC World Congress 2023, Jul 2023, Yokohama, Japan.\n    \n      Conference papers\n      \n      PDF\n      DOI\n      HAL\n    \n  \n\n\n\n  2022\n  \n    Mathematical Criteria for a Priori Performance Estimation of Activities of Daily Living Recognition\n    Florentin Delaine, Gregory Faraut\n    Sensors, 2022, 22 (7), pp.2439.\n    \n      Journal articles\n      \n      PDF\n      DOI\n      HAL\n    \n  \n\n\n\n  2021\n  \n    Long-term deviation detection in human behavior\n    Kevin Fouquet, Gregory Faraut, Jean-Jacques Lesage\n    2021 IEEE 17th International Conference on Automation Science and Engineering (CASE), Aug 2021, Lyon, France. pp.1401-1406.\n    \n      Conference papers\n      \n      PDF\n      DOI\n      HAL\n    \n  \n\n\n\n  2021\n  \n    Model-Based Approach for Anomaly Detection in Smart Home Inhabitant Daily Life\n    Kevin Fouquet, Gregory Faraut, Jean-Jacques Lesage\n    2021 American Control Conference (ACC), May 2021, New Orleans, United States. pp.3596-3601.\n    \n      Conference papers\n      \n      PDF\n      DOI\n      HAL\n    \n  \n\n\n\n  2020\n  \n    Life Habits Modeling with Stochastic Timed Automata in Ambient Assisted Living\n    Kevin Fouquet, Gregory Faraut, Jean-Jacques Lesage\n    2020 IEEE International Conference on Systems, Man, and Cybernetics (SMC), Oct 2020, Toronto, Canada. pp. 2740-2745.\n    \n      Conference papers\n      \n      PDF\n      \n      HAL\n    \n  \n\n\n\n  2020\n  \n    Human Activity Discovery and Recognition using Probabilistic Finite-State Automata\n    K Viard, M. P. Fanti, Gregory Faraut, J-J Lesage\n    IEEE Transactions on Automation Science and Engineering, In press, 17 (4), pp. 2085-2096.\n    \n      Journal articles\n      \n      PDF\n      \n      HAL\n    \n  \n\n\n\n  2019\n  \n    Discovering of the unobservable behaviour of an Interpreted Petri Net model\n    Francesco Basile, Gregory Faraut, Luigi Ferrara, Jean-Jacques Lesage\n    58th IEEE Conf. on Decision and Control (CDC’19), Dec 2019, Nice, France. pp. 2021-2026.\n    \n      Conference papers\n      \n      PDF\n      \n      HAL\n    \n  \n\n\n\n  2019\n  \n    An Optimization-Based Approach to Discover the Unobservable Behavior of a Discrete-Event System Through Interpreted Petri Nets\n    Francesco Basile, Gregory Faraut, Luigi Ferrara, Jean-Jacques Lesage\n    IEEE Transactions on Automation Science and Engineering, 2019, pp.1-15.\n    \n      Journal articles\n      \n      PDF\n      DOI\n      HAL\n    \n  \n\n\n\n  2018\n  \n    An Integrated Framework for Binary Sensor Placement and Inhabitants Location Tracking\n    Maria Pia Fanti, Gregory Faraut, Jean-Jacques Lesage, Michele Roccotelli\n    IEEE Transactions on Systems, Man and Cybernetics, Part A: Systems and Humans, 2018, 48 (1), pp. 154-160.\n    \n      Journal articles\n      \n      PDF\n      DOI\n      HAL\n    \n  \n\n\n\n  2017\n  \n    Smart Placement of Motion Sensors in a Home Environment\n    Maria Pia Fanti, Michele Roccotelli, Gregory Faraut, Jean-Jacques Lesage\n    IEEE SMC 2017 - IEEE International Conference on Systems, Man, and Cybernetics (SMC), Oct 2017, Banff, Canada. pp.894-899.\n    \n      Conference papers\n      \n      PDF\n      \n      HAL\n    \n  \n\n\n\n  2017\n  \n    Recognition of Human Activity Based on Probabilistic Finite-State Automata\n    Kevin Viard, Maria Pia Fanti, Gregory Faraut, Jean-Jacques Lesage\n    22nd IEEE International Conference on Emerging Technologies And Factory Automation, Sep 2017, Limassol, Cyprus.\n    \n      Conference papers\n      \n      PDF\n      \n      HAL\n    \n  \n\n\n\n  2017\n  \n    Automated Partitioning of Concurrent Discrete Event Systems for Distributed Behavioural Identification\n    Jeremie Saives, Gregory Faraut, Jean-Jacques Lesage\n    IEEE Transactions on Automation Science and Engineering, 2017.\n    \n      Journal articles\n      \n      PDF\n      DOI\n      HAL\n    \n  \n\n\n\n  2017\n  \n    Model-based testing of PLC programs with appropriate conformance relations\n    Anais Guignard, Jean-Marc Faure, Gregory Faraut\n    IEEE Transactions on Industrial Informatics, 2017.\n    \n      Journal articles\n      \n      PDF\n      DOI\n      HAL\n    \n  \n\n\n\n  2016\n  \n    An Event-Based Approach for Discovering Activities of Daily Living by Hidden Markov Models\n    K Viard, Mp Fanti, Gregory Faraut, J-J Lesage\n    15th IEEE Int. Conf. on Ubiquitous Computing and Communications, (IUCC 2016), Dec 2016, Granada, Spain. pp.85-92.\n    \n      Conference papers\n      \n      PDF\n      \n      HAL\n    \n  \n\n\n\n  2016\n  \n    Motion Detector Placement Optimization in Smart Homes for Inhabitant Location Tracking\n    Maria Pia Fanti, Michele Roccotelli, Jean-Jacques Lesage, Gregory Faraut\n    ETFA'16: 21st IEEE Int. Conf. on Emerging Technologies and Factory Automation, Sep 2016, Berlin, Germany.\n    \n      Conference papers\n      \n      PDF\n      \n      HAL\n    \n  \n\n\n\n  2015\n  \n    Identification comportementale des Systèmes à Evénements Discrets réactifs\n    Jérémie Saives, Gregory Faraut, Jean-Jacques Lesage\n    Stephan Merz and Jean-François Pétin. Modélisation des Systèmes Réactifs (MSR 2015), Nov 2015, Nancy, France.\n    \n      Posters\n      \n      PDF\n      \n      HAL\n    \n  \n\n\n\n  2015\n  \n    Activity Discovery and Detection of Behavioural Deviations of an Inhabitant from Binary Sensors\n    Jérémie Saives, Clément Pianon, Gregory Faraut\n    IEEE Transactions on Automation Science and Engineering, 2015, 12 (4), pp.1211 - 1224.\n    \n      Journal articles\n      \n      PDF\n      DOI\n      HAL\n    \n  \n\n\n\n  2015\n  \n    Identification of Discrete Event Systems Unobservable Behaviour by Petri nets using Language Projections\n    Jeremie Saives, Gregory Faraut, Jean-Jacques Lesage\n    IEEE European Control Conference 2015, ECC'15, Johannes Kepler University, Jul 2015, Linz, Austria.\n    \n      Conference papers\n      \n      PDF\n      \n      HAL\n    \n  \n\n\n\n  2015\n  \n    Identification par réseau de Petri du comportement non observable d'un système séquentiel réactif\n    Jérémie Saives, Gregory Faraut, Jean-Jacques Lesage\n    6èmes Journées doctorales du GDR MACS, JDMACS'15, INSA Centre Val de Loire, Jun 2015, Bourges, France.\n    \n      Conference papers\n      \n      PDF\n      \n      HAL\n    \n  \n\n\n\n  2014\n  \n    E-santé et maison intelligente : Une approche à travers le prisme des Systèmes à Evénements Discrets\n    Mickaël Danancher, Jérémie Saives, Gregory Faraut, Jean-Jacques Lesage\n    JETSAN 2014 (Journées d'étude sur la Télésanté), Jun 2014, Troyes, France. pp.51 - 54.\n    \n      Conference papers\n      \n      PDF\n      \n      HAL\n    \n  \n\n\n\n  2014\n  \n    Automated Generation of Models of Activities of Daily Living\n    Jérémie Saives, Gregory Faraut\n    12th International Workshop on Discrete Event Systems-WODES 2014, May 2014, Cachan, France. pp.13-20.\n    \n      Conference papers\n      \n      PDF\n      \n      HAL\n    \n  \n\n\n\n  2013\n  \n    Online Location Tracking of a Single Inhabitant based on a State Estimator\n    Mickaël Danancher, Jean-Jacques Lesage, Lothar Litz, Gregory Faraut\n    Proceedings of the IEEE International Conference on Systems, Man, and Cybernetics - SMC 2013, Oct 2013, Manchester, United Kingdom. pp.391-396.\n    \n      Conference papers\n      \n      PDF\n      DOI\n      HAL\n    \n  \n\n\n\n  2013\n  \n    A DES Simulator for Location Tracking of Inhabitants in Smart Home\n    Mickaël Danancher, Gregory Faraut, Jean-Jacques Lesage, Lothar Litz\n    Proceedings of the 8th EUROSIM Congress on Modelling and Simulation - EUROSIM 2013, Sep 2013, Cardiff, Wales, United Kingdom. pp.330-335.\n    \n      Conference papers\n      \n      PDF\n      \n      HAL\n    \n  \n\n\n\n  2013\n  \n    A Discrete Event Model for Multiple Inhabitants Location Tracking\n    Mickaël Danancher, Jean-Jacques Lesage, Lothar Litz, Gregory Faraut\n    9th IEEE International Conference on Automation Science and Engineering - CASE 2013, Aug 2013, Madison, WI, United States. pp.922-927.\n    \n      Conference papers\n      \n      PDF\n      DOI\n      HAL\n    \n  \n\n\n\n  2011\n  \n    Identification des états équivalents dans l'approche modale\n    Gregory Faraut, Laurent Piétrac, Eric Niel\n    Modélisation des Systèmes Réactifs, MSR'11, Nov 2011, Lille, France. pp.141-156.\n    \n      Conference papers\n      \n      PDF\n      DOI\n      HAL\n    \n  \n\n\n\n  2011\n  \n    Process tracking by equivalent states in modal supervisory control\n    Gregory Faraut, Laurent Piétrac, Eric Niel\n    ETFA 2011, Sep 2011, Toulouse, France. 8 p. (électronique).\n    \n      Conference papers\n      \n      \n      DOI\n      HAL\n    \n  \n\n\n\n  2011\n  \n    Equivalence of Behaviors Between Centralized and Multi-model Approaches\n    Gregory Faraut, Laurent Piétrac, Eric Niel\n    7th International Conference on Automation Science and Engineering, CASE'11, Aug 2011, Trieste, Italy. pp.32-38.\n    \n      Conference papers\n      \n      PDF\n      DOI\n      HAL\n    \n  \n\n\n\n  2010\n  \n    Commutations sûres de mode pour les systèmes à événements discrets\n    Gregory Faraut\n    Automatique / Robotique. INSA de Lyon, 2010. Français.\n    \n      Theses & HDR\n      \n      PDF\n      \n      HAL\n    \n  \n\n\n\n  2010\n  \n    Control Law Synthesis and Reconfiguration Using SCT\n    Gregory Faraut, Laurent Piétrac, Eric Niel\n    SysTol, Oct 2010, Nice, France. pp.576 - 581.\n    \n      Conference papers\n      \n      \n      DOI\n      HAL\n    \n  \n\n\n\n  2009\n  \n    Démarche d'aide à la conception par approche multimode des SED\n    Gregory Faraut, Laurent Piétrac, Eric Niel\n    MSR'09, Nov 2009, Nantes, France. pp.837-853.\n    \n      Conference papers\n      \n      \n      \n      HAL\n    \n  \n\n\n\n  2009\n  \n    Formal Approach to Multimodal Control Design: Application to Mode Switching\n    Gregory Faraut, Laurent Piétrac, Eric Niel\n    IEEE Transactions on Industrial Informatics, 2009, 5 (4), pp.443 - 453.\n    \n      Journal articles\n      \n      PDF\n      DOI\n      HAL\n    \n  \n\n\n\n  2009\n  \n    A New Framework for Mode Switching in SCT\n    Gregory Faraut, Laurent Piétrac, Eric Niel\n    ECC, Aug 2009, Budapest, Hungary. pp.MoC10.3.\n    \n      Conference papers\n      \n      \n      DOI\n      HAL\n    \n  \n\n\n\n  2009\n  \n    Identification des états incompatibles lors d'un changement de mode\n    Gregory Faraut, Laurent Piétrac, Eric Niel\n    JN-JD-MACS, Mar 2009, Angers, France. pp.électronique.\n    \n      Conference papers\n      \n      \n      \n      HAL\n    \n  \n\n\n\n  2009\n  \n    Démarche d'aide à la conception par approche multimode des SED\n    Gregory Faraut, Laurent Piétrac, Eric Niel\n    Journal Européen des Systèmes Automatisés, 2009, 43 (7-9), pp.837-853.\n    \n      Journal articles\n      \n      \n      \n      HAL\n    \n  \n\n\n\n  2008\n  \n    Identification of incompatible states in mode switching\n    Gregory Faraut, Laurent Piétrac, Eric Niel\n    ETFA 2008, Sep 2008, Hambourg, Germany. pp.121 - 128.\n    \n      Conference papers\n      \n      \n      DOI\n      HAL\n    \n  \n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research/control.html",
+    "href": "research/control.html",
+    "title": "Resilient control",
+    "section": "",
+    "text": "Research loop\n  A Human-Cyber-Physical-Social System is controlled to meet its requirements. Its digital twin is built by dynamic identification (theme 1). Comparing the system with its twin detects deviations, which are characterized (theme 2): digital twin update, fault and cyber-attack detection, explainability of deviations, understandable communication, reverse engineering, behavior equivalence and, as a perspective, the mental workload of a human assessed with a human digital twin. These results feed the resilient control of the system (theme 3).\n\n  \n    \n      \n    \n    \n      \n    \n    \n      \n    \n    \n      \n    \n    \n      \n    \n    \n      \n      \n      \n      \n      \n      \n    \n  \n\n  \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n  \n  \n    \n    \n    \n  \n\n  \n  \n    \n    \n  \n  Requirements\n\n  \n  Human-Cyber-Physical-Social System\n  (physical asset)\n  \n  \n\n  \n  Objectives:\n  performance & frugality\n\n  \n  \n  \n  \n  \n  Digital twin\n  (digital asset)\n\n  \n  Cyber-resilience of critical systems\n  \n  \n    \n    \n    \n    \n    \n    \n    \n  \n  \n    Digital twin update\n    Fault & cyber-attack detection\n    Explainability of deviations\n    Understandable communication\n    Reverse engineering\n    Behavior equivalence\n    Human mental workload (perspective)\n  \n\n  \n  \n    3 · Resilient control\n    \n    \n    \n    Resilient control\n    \n    \n      \n      \n      \n      \n      \n      \n      \n      \n      \n    \n    \n    3\n  \n\n  \n  \n    1 · Dynamic identification\n    \n    \n    \n    1\n    Dynamic identification\n  \n\n  \n  \n    2 · Deviation detection & characterization\n    \n    \n    \n    \n    \n    +\n    −\n    Deviation\n    detection\n    \n    \n    \n    \n    \n      \n      \n      \n      \n    \n    \n    \n    \n    2\n    Deviation characterization"
+  },
+  {
+    "objectID": "research/control.html#the-problem",
+    "href": "research/control.html#the-problem",
+    "title": "Resilient control",
+    "section": "The problem",
+    "text": "The problem\nControl closes the loop: the controller must keep the system within its requirements. Here, resilience is understood broadly: controlling very complex systems with today’s performance criteria, such as frugality; planning the paths of teams of robots or drones; keeping the system in operational condition when faults occur, which calls for maintenance, repair and the reconfiguration of its control; and withstanding cyber-attacks on actuators and sensors. Supervisory Control Theory provides controllers that are correct by construction, but its classical setting assumes a single, reliable model. My work extends it, with the help of the digital twin, to systems that are concurrent, switch between modes, are reconfigured or are attacked, and to high-level tasks expressed in temporal logics."
+  },
+  {
+    "objectID": "research/control.html#contributions",
+    "href": "research/control.html#contributions",
+    "title": "Resilient control",
+    "section": "Contributions",
+    "text": "Contributions\n\nConcurrent controllers for complex systems. Higher-dimensional automata, a model of non-interleaving concurrency, to turn controllers specified as interpreted Petri nets into closed-loop controllers and reveal ambiguous or contradictory specifications.\nMulti-robot path planning with temporal logics. Counting Time Temporal Logic, which counts how many times a sub-task is satisfied, solved by integer linear programming and tested on mobile robots, with Shanghai Jiao Tong University (Xiang Yin) and the University of Zaragoza (Cristian Mahulea); path planning for drones is explored in MSc internships with Osaka Metropolitan University (Kai Cai). The same logics plan the daily activities of older people at home according to medical recommendations.\nReconfiguration and safe mode switching. Each operating mode is designed separately, then the conflicts between modes are resolved to obtain ready-to-use control laws, with the conditions under which this multi-model approach behaves like the centralized one; control laws are reconfigured when the system changes, for instance after a fault.\nAttack-resilient supervisory control. Supervisors that withstand a prescribed number of attacks on actuators and on sensors, with Osaka Metropolitan University (Kai Cai); reconfiguration of the control of a cyber-physical system under attack, using its digital twin."
+  },
+  {
+    "objectID": "research/control.html#related-phd-theses-and-projects",
+    "href": "research/control.html#related-phd-theses-and-projects",
+    "title": "Resilient control",
+    "section": "Related PhD theses and projects",
+    "text": "Related PhD theses and projects\nPhD theses — Romain Thibert (2022–2026), Peng Lv (visiting PhD student, 2025), and my own PhD thesis on safe mode switching (Ampère lab, INSA Lyon); see Supervision.\nProjects — CHAAT; see Projects."
+  },
+  {
+    "objectID": "research/control.html#selected-publications",
+    "href": "research/control.html#selected-publications",
+    "title": "Resilient control",
+    "section": "Selected publications",
+    "text": "Selected publications\n\nSupervisory Control Under Indefinite Actuator and Sensor Attacks: Prescribed Resilience — IEEE Transactions on Automatic Control, 2026. Industrial & critical systems\nDesigns supervisors with a prescribed resilience: each unsafe state is protected against a given number of attacks on actuators and on sensors.\nAutomatic Activity Planning Based on Activity Daily Living and Quality of Life Recommendations — WODES, 2026. Human & health\nCombines probabilistic models of a person’s daily activities with medical recommendations to propose a personalized activity program, using variants of linear temporal logic.\nInterpreted Higher-Dimensional Automata for Concurrent Discrete-Event Control — WODES, 2026. Industrial & critical systems\nUses higher-dimensional automata to turn controllers given as interpreted Petri nets into closed-loop controllers, revealing ambiguous or contradictory specifications.\nCounting Time Temporal Logic for Multi-Robot Path Planning in Finite Horizons — IEEE T-ASE, 2025.\nExtends linear temporal logic to count how many times a sub-task is satisfied, and solves the resulting multi-robot path planning problem by integer linear programming.\nEquivalence of behaviors between centralized and multi-model approaches — IEEE CASE, 2011. PDF Industrial & critical systems\nGives the conditions under which the multi-model approach, with smaller models, yields the same controlled behavior as the centralized one.\nFormal Approach to Multimodal Control Design: Application to Mode Switching — IEEE Transactions on Industrial Informatics, 2009. PDF Industrial & critical systems\nA supervisory-control framework to design each operating mode separately, then resolve the conflicts between modes to obtain ready-to-use control laws.\n\n\n← Theme 2: Deviation detection & characterization Back to the research overview →"
+  },
+  {
+    "objectID": "research/identification.html",
+    "href": "research/identification.html",
+    "title": "Dynamic identification",
+    "section": "",
+    "text": "Research loop\n  A Human-Cyber-Physical-Social System is controlled to meet its requirements. Its digital twin is built by dynamic identification (theme 1). Comparing the system with its twin detects deviations, which are characterized (theme 2): digital twin update, fault and cyber-attack detection, explainability of deviations, understandable communication, reverse engineering, behavior equivalence and, as a perspective, the mental workload of a human assessed with a human digital twin. These results feed the resilient control of the system (theme 3).\n\n  \n    \n      \n    \n    \n      \n    \n    \n      \n    \n    \n      \n    \n    \n      \n    \n    \n      \n      \n      \n      \n      \n      \n    \n  \n\n  \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n  \n  \n    \n    \n    \n  \n\n  \n  \n    \n    \n  \n  Requirements\n\n  \n  Human-Cyber-Physical-Social System\n  (physical asset)\n  \n  \n\n  \n  Objectives:\n  performance & frugality\n\n  \n  \n  \n  \n  \n  Digital twin\n  (digital asset)\n\n  \n  Cyber-resilience of critical systems\n  \n  \n    \n    \n    \n    \n    \n    \n    \n  \n  \n    Digital twin update\n    Fault & cyber-attack detection\n    Explainability of deviations\n    Understandable communication\n    Reverse engineering\n    Behavior equivalence\n    Human mental workload (perspective)\n  \n\n  \n  \n    3 · Resilient control\n    \n    \n    \n    Resilient control\n    \n    \n      \n      \n      \n      \n      \n      \n      \n      \n      \n    \n    \n    3\n  \n\n  \n  \n    1 · Dynamic identification\n    \n    \n    \n    1\n    Dynamic identification\n  \n\n  \n  \n    2 · Deviation detection & characterization\n    \n    \n    \n    \n    \n    +\n    −\n    Deviation\n    detection\n    \n    \n    \n    \n    \n      \n      \n      \n      \n    \n    \n    \n    \n    2\n    Deviation characterization"
+  },
+  {
+    "objectID": "research/identification.html#the-problem",
+    "href": "research/identification.html#the-problem",
+    "title": "Dynamic identification",
+    "section": "The problem",
+    "text": "The problem\nModel-based methods — fault diagnosis, safety analysis, model checking, simulation, reverse engineering — all need a model of the system. For many real systems, experts cannot write it: legacy systems without documentation, state-space explosion, complex systems, human behavior. Identification builds it from data: given a class of models, a criterion and measurements of the input and output signals, find the model that best fits the observations (Åström, 1971).\nThe identification of discrete event systems raises specific difficulties: no predetermined model structure exists, combinatorics explode, and part of the behavior cannot be observed. Above all, the goal is not a model built once but a digital twin: a virtual model that mimics the behavior of its physical system and is updated with its data throughout its life cycle (AIAA, 2020). It must therefore be faithful to the observed behavior, readable — for reverse engineering, certification or medical staff — and follow the system as it ages or is reconfigured: digital twin update from observed behavior matters as much as the initial identification. This twin is the core of the other themes: deviation detection and explainability, behavior equivalence, verification, resilient control."
+  },
+  {
+    "objectID": "research/identification.html#contributions",
+    "href": "research/identification.html#contributions",
+    "title": "Dynamic identification",
+    "section": "Contributions",
+    "text": "Contributions\n\nReverse engineering of PLC-based systems. Recovering an understandable model of legacy control systems whose documentation is missing or outdated: a formal approach for timed logic systems based on programmable logic controllers, with EDF R&D (CIFRE PhD started in 2026).\nPetri net identification from input/output sequences. Black-box identification of reactive systems by interpreted Petri nets: models readable by engineers, built from the input/output event sequences of a controlled system for reverse engineering, including the part of its behavior that cannot be observed, and distributed into subsystems for large concurrent systems.\nHybrid automaton identification for the digital twins of cyber-physical systems. Models that combine discrete and continuous dynamics, identified online and adaptively so that they follow the system as it evolves, and optimized globally for fidelity and readability.\nIdentification of human behavior. Models of the activities of daily living of a smart-home inhabitant, discovered from binary sensor events with automata, hidden Markov models and probabilistic finite-state automata, to recognize the activity in progress; criteria to estimate a priori whether a set of sensors allows this recognition; placement of motion sensors to locate the inhabitants.\nClinical pathways. Probabilistic timed Petri nets built from hospital data with pattern mining, to design and evaluate clinical pathways with the physicians of the Clinical Hospital of Zaragoza.\n\n\n\n\n\n\nBlack-box identification: observing the inputs and outputs of a reactive system\n\n\n\n\n\n\n\nProbabilistic automaton of activities of daily living"
+  },
+  {
+    "objectID": "research/identification.html#related-phd-theses-and-projects",
+    "href": "research/identification.html#related-phd-theses-and-projects",
+    "title": "Dynamic identification",
+    "section": "Related PhD theses and projects",
+    "text": "Related PhD theses and projects\nPhD theses — Jérémie Saives (2013–2016), Kevin Viard (2015–2018), Yan Monier (2021–2024), Guillaume Brieussel (2026–2029, CIFRE with EDF R&D); see Supervision.\nProjects — OPTIMA-DTMS, reverse engineering of PLC-based systems (EDF R&D), VALIDATOR, ProMAut, ITSCABA; see Projects."
+  },
+  {
+    "objectID": "research/identification.html#selected-publications",
+    "href": "research/identification.html#selected-publications",
+    "title": "Dynamic identification",
+    "section": "Selected publications",
+    "text": "Selected publications\n\nProbabilistic timed Petri nets for clinical pathway design and analysis: a case study — Discrete Event Dynamic Systems, 2025. Human & health\nCombines pattern mining and probabilistic timed Petri nets to design and evaluate clinical pathways, applied with medical professionals to anterior cruciate ligament ruptures from real data.\nA new global optimization for hybrid automaton identification — WODES, 2024. PDF Industrial & critical systems\nAdds a global optimization step to hybrid automaton identification, balancing model distance, sequential fidelity and automaton structure instead of solving local problems one after another.\nInferring Moore Machine for Adaptive Online Hybrid Automaton Identification — IFAC World Congress, 2023. PDF Industrial & critical systems\nIdentifies hybrid systems online and adaptively, through a mapping between hybrid automata and discrete-event Moore machines, so that the model can follow the system as it evolves.\nHuman Activity Discovery and Recognition Using Probabilistic Finite-State Automata — IEEE T-ASE, 2020. PDF Human & health\nDiscovers and recognizes activities of daily living with probabilistic finite-state automata, using a normalized likelihood and perplexity whose computation is simplified.\nAn Optimization-Based Approach to Discover the Unobservable Behavior of a Discrete-Event System Through Interpreted Petri Nets — IEEE T-ASE, 2019. PDF Industrial & critical systems\nDiscovers the unobservable part of a system’s behavior from long event sequences, by adding places to an interpreted Petri net through optimization-based net synthesis.\nAutomated Partitioning of Concurrent Discrete-Event Systems for Distributed Behavioral Identification — IEEE T-ASE, 2017. PDF Industrial & critical systems\nSplits a concurrent system into subsystems so that the distributed models identified from its input/output events are as readable as possible, for reverse engineering.\n\n\n← Research overview Next theme: Deviation detection & characterization →"
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "Since 2011, Gregory FARAUT is with the Dept. of Mechanical Engineering of ENS Paris-Saclay, Paris-Saclay University (France). He is currently involved in the teaching of the following courses at graduate levels.\nMy teaching duty is currently about 320h/year (face-to-face with students)"
+  },
+  {
+    "objectID": "teaching.html#teaching-responsibilities",
+    "href": "teaching.html#teaching-responsibilities",
+    "title": "Teaching",
+    "section": "Teaching responsibilities",
+    "text": "Teaching responsibilities\n\nHead of the Master’s programme in Complex Systems Engineering (mention ISC), Paris-Saclay University — coordination of the M1 and M2 tracks of CentraleSupélec, University of Évry and ENS Paris-Saclay, since 2024\nHead of the M2 AMSS (Industry of the Future and Intelligent Systems), Paris-Saclay University, 2020–2024\nHead of the automation teaching platform, Department of Mechanical Engineering, ENS Paris-Saclay, 2014–2020\nHead of internships, Department of Mechanical Engineering, ENS Paris-Saclay, 2012–2019"
+  },
+  {
+    "objectID": "teaching.html#discrete-event-systems-des",
+    "href": "teaching.html#discrete-event-systems-des",
+    "title": "Teaching",
+    "section": "Discrete Event Systems (DES)",
+    "text": "Discrete Event Systems (DES)\n\nLanguage Theory\nEvent-driven System\nAutomata Theory\nSupervisory Control Theory"
+  },
+  {
+    "objectID": "teaching.html#performance-of-industrial-systems",
+    "href": "teaching.html#performance-of-industrial-systems",
+    "title": "Teaching",
+    "section": "Performance of industrial systems",
+    "text": "Performance of industrial systems\n\nPetri Nets\nTimed Petri Nets\nColored Petri Net\nSynthesis of Petri Nets\nPetri Nets simulation"
+  },
+  {
+    "objectID": "teaching.html#diagnostic-and-verification",
+    "href": "teaching.html#diagnostic-and-verification",
+    "title": "Teaching",
+    "section": "Diagnostic and verification",
+    "text": "Diagnostic and verification\n\nDiagnostic frameworks for DES\nProbabilistic Petri Nets\nHybrid Petri Nets\nModel-checking\nTests generation"
+  },
+  {
+    "objectID": "teaching.html#optimization-and-ai",
+    "href": "teaching.html#optimization-and-ai",
+    "title": "Teaching",
+    "section": "Optimization and AI",
+    "text": "Optimization and AI\n\nLinear Programming (LP)\nInteger-Linear Programming (ILP, MILP)\nNon-Linear Programming (Quasi-Newton method, BFGS, etc.)\nHeuristic (Simulated annealing, Genetic Algo, etc.)\nAI techniques (basics : RNN, LLM, etc.)"
+  },
+  {
+    "objectID": "teaching.html#linear-control-theory---basics",
+    "href": "teaching.html#linear-control-theory---basics",
+    "title": "Teaching",
+    "section": "Linear Control Theory - basics",
+    "text": "Linear Control Theory - basics\n\nControl of continuous systems (Fourier-Laplace Transform)\nMIMO system, stability\nController Synthesis (Basics and advanced controler)\nDiscrete-timed continuous system"
+  }
+]

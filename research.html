@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Research of Gregory Faraut on discrete event systems: dynamic identification and digital twins, detection of faults and cyber-attacks, attack-resilient control.">
+
+<title>Gregory Faraut – Research: Discrete Event Systems, Digital Twins &amp; Cyber-Resilience – ENS Paris-Saclay, LURPA</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./assets/img/favicon.ico" rel="icon">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-c329fb21214260c830d629bb98f14d81.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+
+<link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Gregory Faraut – Research: Discrete Event Systems, Digital Twins &amp; Cyber-Resilience">
+<meta property="og:description" content="Research of Gregory Faraut on discrete event systems: dynamic identification and digital twins, detection of faults and cyber-attacks, attack-resilient control.">
+<meta property="og:site_name" content="Gregory Faraut">
+<meta name="twitter:title" content="Gregory Faraut – Research: Discrete Event Systems, Digital Twins &amp; Cyber-Resilience">
+<meta name="twitter:description" content="Research of Gregory Faraut on discrete event systems: dynamic identification and digital twins, detection of faults and cyber-attacks, attack-resilient control.">
+<meta name="twitter:card" content="summary">
+</head>
+
+<body class="nav-fixed research-page fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Gregory Faraut</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./research.html" aria-current="page"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./projects.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./publications.html"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./team.html"> 
+<span class="menu-text">Supervision</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./teaching.html"> 
+<span class="menu-text">Teaching</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./service.html"> 
+<span class="menu-text">Service</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./cv.html"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./contact.html"> 
+<span class="menu-text">Contact</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="mailto:gregory.faraut+pages@ens-paris-saclay.fr"> <i class="bi bi-envelope" role="img" aria-label="Email">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://cv.hal.science/gfaraut"> <i class="bi bi-journal-text" role="img" aria-label="HAL">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://orcid.org/0000-0003-0388-932X"> <i class="bi bi-person-badge" role="img" aria-label="ORCID">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Research</h1>
+</div>
+
+<div>
+  <div class="description">
+    Research of Gregory Faraut on discrete event systems: dynamic identification and digital twins, detection of faults and cyber-attacks, attack-resilient control.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>My research addresses the modeling, analysis and supervision of complex systems, including human-cyber-physical systems, at the crossroads of computer science, control and cyber-physical systems. <strong>Discrete Event Systems</strong> are its theoretical basis. From observed data, I build interpretable behavioral models — the <strong>digital twin</strong> of a system — and use them to detect and explain deviations and to keep the system safe when they occur. The aim is to make these systems more <em>reflexive</em>: aware of their own capabilities, able to monitor their behavior, to detect deviations from the expected operation and to explain them in an understandable way.</p>
+<div class="research-loop research-loop-wide">
+<svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 960 470" class="research-loop-svg" font-family="'Open Sans', Arial, sans-serif" font-size="15" role="group" aria-labelledby="loop-title loop-desc">
+  <title id="loop-title">Research loop</title>
+  <desc id="loop-desc">A Human-Cyber-Physical-Social System is controlled to meet its requirements. Its digital twin is built by dynamic identification (theme 1). Comparing the system with its twin detects deviations, which are characterized (theme 2): digital twin update, fault and cyber-attack detection, explainability of deviations, understandable communication, reverse engineering, behavior equivalence and, as a perspective, the mental workload of a human assessed with a human digital twin. These results feed the resilient control of the system (theme 3).</desc>
+
+  <defs>
+    <marker id="loop-arrow" viewbox="0 0 10 10" refx="10" refy="5" markerwidth="10" markerheight="10" markerunits="userSpaceOnUse" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#313E48"></path>
+    </marker>
+    <marker id="loop-arrow-small" viewbox="0 0 10 10" refx="10" refy="5" markerwidth="7" markerheight="7" markerunits="userSpaceOnUse" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#63003C"></path>
+    </marker>
+    <marker id="loop-arrow-t1" viewbox="0 0 10 10" refx="10" refy="5" markerwidth="16" markerheight="16" markerunits="userSpaceOnUse" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7d55c7"></path>
+    </marker>
+    <marker id="loop-arrow-t2" viewbox="0 0 10 10" refx="10" refy="5" markerwidth="11" markerheight="11" markerunits="userSpaceOnUse" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#007582"></path>
+    </marker>
+    <marker id="loop-arrow-t3" viewbox="0 0 10 10" refx="10" refy="5" markerwidth="11" markerheight="11" markerunits="userSpaceOnUse" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#63003C"></path>
+    </marker>
+    <symbol id="loop-hcps" viewbox="0 0 120 60">
+      <path d="M4,58 V30 L24,18 V30 L44,18 V30 L64,18 V58 Z"></path>
+      <rect x="14" y="40" width="9" height="9"></rect>
+      <rect x="30" y="40" width="9" height="9"></rect>
+      <rect x="46" y="40" width="9" height="9"></rect>
+      <circle cx="96" cy="24" r="8"></circle>
+      <path d="M82,58 V48 a14,12 0 0 1 28,0 V58 Z"></path>
+    </symbol>
+  </defs>
+
+  <g class="loop-neutral" fill="none" stroke="#313E48" stroke-width="2">
+    <!-- Exigences → commande → système → objectifs -->
+    <path d="M90,95 H198" marker-end="url(#loop-arrow)"></path>
+    <path d="M330,95 H448" marker-end="url(#loop-arrow)"></path>
+    <path d="M600,95 H944" marker-end="url(#loop-arrow)"></path>
+    <!-- Commande → jumeau numérique -->
+    <path d="M390,95 V265 H448" marker-end="url(#loop-arrow)"></path>
+    <!-- Sorties du système et du jumeau → comparateur -->
+    <path d="M780,95 V246" marker-end="url(#loop-arrow)"></path>
+    <path d="M600,265 H761" marker-end="url(#loop-arrow)"></path>
+    <!-- Résultats de la caractérisation -->
+    <path d="M360,399 H310"></path>
+    <path d="M310,409 V217"></path>
+    <path d="M310,217 H282" marker-end="url(#loop-arrow)"></path>
+    <path d="M310,249 H282" marker-end="url(#loop-arrow)"></path>
+    <path d="M310,281 H282" marker-end="url(#loop-arrow)"></path>
+    <path d="M310,313 H282" marker-end="url(#loop-arrow)"></path>
+    <path d="M310,345 H282" marker-end="url(#loop-arrow)"></path>
+    <path d="M310,377 H282" marker-end="url(#loop-arrow)"></path>
+    <path d="M310,409 H282" marker-end="url(#loop-arrow)"></path>
+  </g>
+  <g fill="#313E48">
+    <circle cx="390" cy="95" r="4"></circle>
+    <circle cx="780" cy="95" r="4"></circle>
+    <circle cx="310" cy="217" r="4"></circle>
+  </g>
+
+  <!-- Exigences (humain) -->
+  <g fill="#313E48">
+    <circle cx="60" cy="78" r="10"></circle>
+    <path d="M42,108 a18,16 0 0 1 36,0 Z"></path>
+  </g>
+  <text x="60" y="130" text-anchor="middle" fill="#313E48">Requirements</text>
+
+  <!-- Système physique (HCPSS) -->
+  <text x="525" y="22" text-anchor="middle" font-weight="700" fill="#313E48">Human-Cyber-Physical-Social System</text>
+  <text x="525" y="40" text-anchor="middle" font-size="13" fill="#52616B">(physical asset)</text>
+  <rect x="450" y="50" width="150" height="90" rx="8" fill="#F7F7F9" stroke="#313E48" stroke-width="2"></rect>
+  <use href="#loop-hcps" x="465" y="65" width="120" height="60" fill="#52616B"></use>
+
+  <!-- Objectifs -->
+  <text x="850" y="62" text-anchor="middle" font-size="14" fill="#52616B">Objectives:</text>
+  <text x="850" y="80" text-anchor="middle" font-size="14" fill="#313E48">performance &amp; frugality</text>
+
+  <!-- Jumeau numérique -->
+  <rect x="450" y="220" width="150" height="90" rx="8" fill="#F7F7F9" stroke="#313E48" stroke-width="2"></rect>
+  <rect x="470" y="228" width="110" height="64" rx="4" fill="#fff" stroke="#313E48" stroke-width="2"></rect>
+  <path d="M515,292 h20 l4,10 h-28 z" fill="#313E48"></path>
+  <use href="#loop-hcps" x="482" y="237" width="86" height="43" fill="none" stroke="#52616B" stroke-width="2" stroke-dasharray="4 3"></use>
+  <text x="525" y="330" text-anchor="middle" font-weight="700" fill="#313E48">Digital twin</text>
+  <text x="525" y="347" text-anchor="middle" font-size="13" fill="#52616B">(digital asset)</text>
+
+  <!-- Résultats de la caractérisation : cyber-résilience.
+       Cadre en pointillés = perspective -->
+  <text x="150" y="180" text-anchor="middle" font-size="14" font-style="italic" fill="#52616B">Cyber-resilience of critical systems</text>
+  <path d="M22,200 q0,-6 8,-6 h112 q8,0 8,-6 q0,6 8,6 h112 q8,0 8,6" fill="none" stroke="#52616B" stroke-width="1.5"></path>
+  <g fill="#fff" stroke="#52616B" stroke-width="1.5">
+    <rect x="20" y="204" width="260" height="26" rx="4"></rect>
+    <rect x="20" y="236" width="260" height="26" rx="4"></rect>
+    <rect x="20" y="268" width="260" height="26" rx="4"></rect>
+    <rect x="20" y="300" width="260" height="26" rx="4"></rect>
+    <rect x="20" y="332" width="260" height="26" rx="4"></rect>
+    <rect x="20" y="364" width="260" height="26" rx="4"></rect>
+    <rect x="20" y="396" width="260" height="26" rx="4" stroke-dasharray="5 3"></rect>
+  </g>
+  <g font-size="14" fill="#313E48" text-anchor="middle">
+    <text x="150" y="222">Digital twin update</text>
+    <text x="150" y="254">Fault &amp; cyber-attack detection</text>
+    <text x="150" y="286">Explainability of deviations</text>
+    <text x="150" y="318">Understandable communication</text>
+    <text x="150" y="350">Reverse engineering</text>
+    <text x="150" y="382">Behavior equivalence</text>
+    <text x="150" y="414" font-style="italic" fill="#52616B">Human mental workload (perspective)</text>
+  </g>
+
+  <!-- ===== Thème 3 : commande résiliente ===== -->
+  <a href="./research/control.html" class="loop-theme t-control">
+    <title>3 · Resilient control</title>
+    <rect class="loop-hit" x="186" y="18" width="160" height="132" fill="#fff" fill-opacity="0"></rect>
+    <!-- Retour des résultats vers la commande -->
+    <path d="M310,213 V144" fill="none" stroke="#63003C" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#loop-arrow-t3)"></path>
+    <text class="loop-label" x="265" y="33" text-anchor="middle" font-weight="700" fill="#63003C">Resilient control</text>
+    <rect class="loop-block" x="200" y="50" width="130" height="90" rx="8" fill="#fff" stroke="#63003C" stroke-width="2.5"></rect>
+    <g fill="none" stroke="#63003C" stroke-width="1.8">
+      <circle cx="232" cy="76" r="8" fill="#63003C"></circle>
+      <circle cx="298" cy="76" r="8"></circle>
+      <circle cx="298" cy="116" r="8"></circle>
+      <circle cx="232" cy="116" r="8"></circle>
+      <path d="M241,76 H288" marker-end="url(#loop-arrow-small)"></path>
+      <path d="M298,85 V106" marker-end="url(#loop-arrow-small)"></path>
+      <path d="M289,116 H242" marker-end="url(#loop-arrow-small)"></path>
+      <path d="M232,107 V86" marker-end="url(#loop-arrow-small)"></path>
+      <path d="M240,110 L289,82" marker-end="url(#loop-arrow-small)"></path>
+    </g>
+    <circle cx="200" cy="50" r="12" fill="#63003C"></circle>
+    <text x="200" y="55" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+  </a>
+
+  <!-- ===== Thème 1 : identification dynamique ===== -->
+  <a href="./research/identification.html" class="loop-theme t-identification">
+    <title>1 · Dynamic identification</title>
+    <rect class="loop-hit" x="505" y="142" width="250" height="74" fill="#fff" fill-opacity="0"></rect>
+    <path class="loop-block" d="M525,141 V216" fill="none" stroke="#7d55c7" stroke-width="4" marker-end="url(#loop-arrow-t1)"></path>
+    <circle cx="555" cy="178" r="12" fill="#7d55c7"></circle>
+    <text x="555" y="183" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+    <text class="loop-label" x="573" y="183" font-weight="700" fill="#7d55c7">Dynamic identification</text>
+  </a>
+
+  <!-- ===== Thème 2 : détection et caractérisation des déviations ===== -->
+  <a href="./research/detection.html" class="loop-theme t-detection">
+    <title>2 · Deviation detection &amp; characterization</title>
+    <rect class="loop-hit" x="752" y="236" width="150" height="60" fill="#fff" fill-opacity="0"></rect>
+    <rect class="loop-hit" x="340" y="352" width="200" height="118" fill="#fff" fill-opacity="0"></rect>
+    <!-- Comparateur -->
+    <circle class="loop-block" cx="780" cy="265" r="17" fill="#fff" stroke="#007582" stroke-width="2.5"></circle>
+    <path d="M768,253 L792,277 M792,253 L768,277" stroke="#007582" stroke-width="2"></path>
+    <text x="764" y="242" text-anchor="middle" font-size="16" font-weight="700" fill="#313E48">+</text>
+    <text x="748" y="258" text-anchor="middle" font-size="16" font-weight="700" fill="#313E48">−</text>
+    <text class="loop-label" x="808" y="262" font-weight="700" fill="#007582">Deviation</text>
+    <text class="loop-label" x="808" y="280" font-weight="700" fill="#007582">detection</text>
+    <!-- Comparateur → caractérisation -->
+    <path d="M780,282 V399 H472" fill="none" stroke="#007582" stroke-width="2" marker-end="url(#loop-arrow-t2)"></path>
+    <!-- Caractérisation -->
+    <rect class="loop-block" x="360" y="364" width="110" height="70" rx="8" fill="#fff" stroke="#007582" stroke-width="2.5"></rect>
+    <g fill="#9AA5AD">
+      <rect x="376" y="412" width="9" height="14"></rect>
+      <rect x="389" y="400" width="9" height="26"></rect>
+      <rect x="402" y="388" width="9" height="38" fill="#007582"></rect>
+      <rect x="415" y="406" width="9" height="20"></rect>
+    </g>
+    <circle cx="440" cy="390" r="12" fill="#fff" fill-opacity="0.6" stroke="#007582" stroke-width="3"></circle>
+    <path d="M449,399 L459,409" stroke="#007582" stroke-width="4" stroke-linecap="round"></path>
+    <circle cx="360" cy="364" r="12" fill="#007582"></circle>
+    <text x="360" y="369" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+    <text class="loop-label" x="415" y="458" text-anchor="middle" font-weight="700" fill="#007582">Deviation characterization</text>
+  </a>
+</svg>
+
+</div>
+<p>The figure links the three themes of my research. A Human-Cyber-Physical-Social System — a production system, a critical infrastructure, a person at home — is controlled to meet its requirements and its objectives of performance and frugality. Its digital twin is built and kept up to date by <strong>dynamic identification</strong> (1). Comparing the behavior of the system with that of its twin reveals <strong>deviations</strong>, which are then characterized and explained (2): a fault, a cyber-attack, a change in daily-life habits, or a twin that no longer fits its system. These results feed the <strong>resilient control</strong> of the system (3). Identification and behavior equivalence also support the reverse engineering of legacy systems. The dashed box, assessing the mental workload of a human through a human digital twin, is a perspective. Each block of the figure leads to the page of its theme.</p>
+<section id="identification" class="level2 t-identification">
+<h2 class="t-identification anchored" data-anchor-id="identification"><span class="theme-num">1</span> Dynamic identification</h2>
+<p>Building the <strong>digital twin</strong> of an existing system from the observation of its inputs and outputs, when no model is available: legacy systems without documentation, systems too complex to be modeled by hand, human behavior. The twin — automata, interpreted Petri nets, hybrid or probabilistic automata — must be <strong>faithful</strong> to the observed behavior, readable, and <strong>updated over time</strong> as the system ages or is reconfigured. It is the core of the other themes: verification, deviation detection, explainability, behavior equivalence, control. It also supports the <strong>reverse engineering</strong> of legacy control systems, for instance PLC-based systems in the energy sector, and models the daily habits of a person or a clinical pathway.</p>
+<p><a href="./research/identification.html" class="more-link">Read more →</a></p>
+</section>
+<section id="detection" class="level2 t-detection">
+<h2 class="t-detection anchored" data-anchor-id="detection"><span class="theme-num">2</span> Deviation detection &amp; characterization</h2>
+<p>Comparing the observed behavior with the behavior predicted by the digital twin to detect deviations, then characterizing them: a fault or a cyber-attack, a sudden event such as a fall or a slow drift caused by a disease, a twin that must be updated. Detection is only a first step. <strong>Explainability</strong> of the deviations, <strong>AI methods</strong> combined with interpretable models, and <strong>understandability</strong> of the results for the operator or the medical staff allow them to act early, including through <strong>maintenance</strong>: corrective, but also predictive and preventive thanks to the digital twin.</p>
+<p><a href="./research/detection.html" class="more-link">Read more →</a></p>
+</section>
+<section id="control" class="level2 t-control">
+<h2 class="t-control anchored" data-anchor-id="control"><span class="theme-num">3</span> Resilient control</h2>
+<p>Synthesizing controllers that keep the system within its requirements, building on Supervisory Control Theory and on the digital twin. Resilience is understood broadly: controlling very complex systems with today’s performance criteria, such as <strong>frugality</strong>; <strong>multi-robot path planning</strong> with temporal logics, for teams of robots or drones; keeping the system in operational condition when faults occur, through maintenance, repair and control <strong>reconfiguration</strong>; and attack-resilient supervisory control, which withstands attacks on actuators and sensors, for the <strong>cybersecurity</strong> of critical systems.</p>
+<p><a href="./research/control.html" class="more-link">Read more →</a></p>
+</section>
+<section id="application-fields" class="level2">
+<h2 class="anchored" data-anchor-id="application-fields">Application fields</h2>
+<p>The same discrete-event models and methods serve two families of systems. On the theme pages, a tag beside each selected publication gives its field.</p>
+<ul>
+<li><span class="domain-tag domain-industry">Industrial &amp; critical systems</span> — manufacturing systems and their controllers, legacy PLC-based systems to be reverse-engineered (for instance in the energy sector), cyber-physical systems exposed to faults and cyber-attacks, in the spirit of Industry 4.0 and 5.0.</li>
+<li><span class="domain-tag domain-human">Human &amp; health</span> — daily-life habits of frail and older people in smart homes (Ambient Assisted Living), remote patient monitoring, clinical pathways in hospitals.</li>
+</ul>
+<div class="join-us">
+<p><strong>Working together.</strong> I welcome collaborations with industrial and academic partners on these themes — joint research projects, CIFRE PhDs, internships — for instance on the reverse engineering and digital twins of legacy control systems, the cyber-resilience of PLC-controlled and other critical systems, or the monitoring of people at home. <a href="./contact.html">Contact me</a>.</p>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/gfaraut\.github\.io");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Gregory Faraut — ENS Paris-Saclay, LURPA</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="https://www.universite-paris-saclay.fr/"><img src="./assets/logo-universite-paris-saclay.png" class="logo-ups img-fluid" alt="Université Paris-Saclay"></a> <a href="https://ens-paris-saclay.fr"><img src="./assets/logo-ens-paris-saclay.png" class="logo-ens img-fluid" alt="ENS Paris-Saclay"></a> <a href="https://lurpa.ens-paris-saclay.fr"><img src="./assets/logo-lurpa.png" class="logo-lurpa img-fluid" alt="LURPA"></a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

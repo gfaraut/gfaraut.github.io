@@ -1,0 +1,330 @@
+/* Règles propres au site perso (le thème vient du socle lurpa-html). */
+
+:root {
+  --site-prune: #63003C;
+  --site-canard: #007582;
+  --site-filet: #D6DBDF;
+  --site-fond: #F7F7F9;
+  /* Couleurs des trois thèmes de recherche (mêmes valeurs dans assets/img/research-loop.svg) */
+  --theme-identification: #7d55c7;
+  --theme-detection: #007582;
+  --theme-control: #63003C;
+}
+
+/* ---------- Publications (liste générée depuis HAL) ---------- */
+.pub-item {
+  display: flex;
+  gap: 1rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--site-filet);
+}
+.pub-year {
+  flex: 0 0 3.2rem;
+  font-weight: 600;
+  color: var(--site-canard);
+}
+.pub-title { font-weight: 600; line-height: 1.35; }
+.pub-authors, .pub-venue { font-size: 0.92em; color: #52616B; }
+.pub-links {
+  margin-top: 0.35rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  font-size: 0.8em;
+}
+/* Étiquettes discrètes : type de publication et liens PDF / DOI / HAL */
+.pub-links a, .pub-type, .pub-rank {
+  padding: 0.05rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--site-filet);
+  text-decoration: none;
+}
+.pub-links a:hover { border-color: var(--site-prune); }
+/* Lien PDF (HAL) des publications choisies, sur les pages de thème : même pastille. */
+a.pdf-link {
+  font-size: 0.8em;
+  padding: 0.05rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--site-filet);
+  text-decoration: none;
+}
+a.pdf-link:hover { border-color: var(--site-prune); }
+/* La « description » d'une page sert aux moteurs de recherche ; on ne l'affiche sous le titre
+   que sur les pages qui le demandent (body-classes: show-description). */
+body:not(.show-description) #title-block-header .description { display: none; }
+.pub-type { background: var(--site-fond); color: #52616B; }
+/* Badge de revue : non affiché depuis l'alignement sur DORA (voir _templates/publications.ejs). */
+.pub-rank {
+  background: var(--site-canard);
+  border-color: var(--site-canard);
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Note DORA (page Publications) */
+.dora-note {
+  font-size: 0.9em;
+  color: #52616B;
+  background: var(--site-fond);
+  border-left: 4px solid var(--site-canard);
+  padding: 0.7rem 1rem;
+  margin: 1rem 0 1.5rem;
+}
+.dora-note p:last-child { margin-bottom: 0; }
+
+/* ---------- Accueil : pleine largeur, mais bornée sur grand écran ---------- */
+body.home #quarto-content {
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+}
+/* Pas de titre de page sur l'accueil : le bloc vide laissé par Quarto (et son filet) est masqué. */
+body.home #title-block-header { display: none; }
+
+/* ---------- En-tête de l'accueil ---------- */
+.hero {
+  display: grid;
+  grid-template-columns: 17rem 1fr;
+  gap: 3rem;
+  align-items: start;
+  margin: 1.5rem 0 1rem;
+}
+.hero-id { text-align: center; }
+.hero-id p { margin-bottom: 0.4rem; }
+.hero-photo {
+  width: 14rem;
+  height: 14rem;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.hero-name {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--site-prune);
+  margin-top: 0.6rem;
+}
+.hero-role {
+  display: block;
+  color: #52616B;
+  padding-bottom: 0.9rem;
+  margin-bottom: 0.9rem;
+  border-bottom: 3px solid var(--site-prune);
+}
+.hero-link {
+  display: inline-block;
+  margin: 0.2rem 0.1rem;
+  padding: 0.15rem 0.7rem;
+  font-size: 0.85em;
+  border: 1px solid var(--site-filet);
+  border-radius: 4px;
+  text-decoration: none;
+  color: #313E48;
+}
+.hero-link:hover { border-color: var(--site-prune); color: var(--site-prune); }
+.hero-text h2 { margin-top: 1.2rem; }
+/* Bouton « Copy the biosketch » (accueil) */
+.copy-bio {
+  margin-top: 0.2rem;
+  padding: 0.15rem 0.7rem;
+  font-size: 0.85em;
+  color: #313E48;
+  background: #fff;
+  border: 1px solid var(--site-filet);
+  border-radius: 4px;
+  cursor: pointer;
+}
+.copy-bio:hover { border-color: var(--site-prune); color: var(--site-prune); }
+
+/* Logos des institutions : accueil (colonne de gauche) et pied de page.
+   Le logo ENS a de larges marges dans son fichier : il est affiché plus haut
+   pour que son texte ait la même taille apparente que les deux autres. */
+.hero-logos p {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  margin: 1.2rem 0 0;
+}
+.hero-logos img { width: auto; }
+.hero-logos .logo-ups   { height: 2.8rem; }
+.hero-logos .logo-ens   { height: 4.4rem; }
+.hero-logos .logo-lurpa { height: 2.8rem; }
+
+.nav-footer-right p { display: flex; align-items: center; gap: 1rem; margin: 0; }
+.nav-footer img { width: auto; vertical-align: middle; }
+.nav-footer .logo-ups   { height: 2rem; }
+.nav-footer .logo-ens   { height: 3rem; }
+.nav-footer .logo-lurpa { height: 2rem; }
+
+/* Mots-clés (accueil) : une liste Markdown affichée en pastilles */
+.keywords ul {
+  list-style: none;
+  padding: 0;
+  margin: 0.6rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.keywords li {
+  margin: 0;
+  padding: 0.2rem 0.75rem;
+  font-size: 0.85em;
+  font-weight: 600;
+  color: var(--site-prune);
+  background: #F4E8EF;
+  border-radius: 999px;
+}
+@media (max-width: 767.98px) {
+  .hero { grid-template-columns: 1fr; gap: 1rem; }
+}
+
+/* ---------- Thèmes de recherche : accueil (figure + cartes) ---------- */
+/* La figure occupe toute la largeur (texte lisible), les trois cartes sont alignées dessous. */
+.research-overview { margin: 1rem 0 2rem; }
+.research-overview .research-loop { max-width: 1060px; margin: 0 auto 1.4rem; }
+.research-overview-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.research-overview-cards > p { grid-column: 1 / -1; margin: 0.2rem 0 0; }
+@media (max-width: 767.98px) {
+  .research-overview-cards { grid-template-columns: 1fr; }
+}
+.theme-card {
+  border: 1px solid var(--site-filet);
+  border-left: 5px solid var(--theme-color, var(--site-prune));
+  border-radius: 6px;
+  padding: 0.7rem 1rem;
+  background: #fff;
+  transition: box-shadow 0.15s;
+}
+.theme-card:hover { box-shadow: 0 2px 10px rgba(49, 62, 72, 0.15); }
+.theme-card h3 { font-size: 1.05rem; margin: 0 0 0.3rem; border: none; }
+.theme-card h3 a { text-decoration: none; color: var(--theme-color); }
+.theme-card p { font-size: 0.92em; color: #52616B; margin-bottom: 0; }
+
+/* Couleur propre à chaque thème (cartes, titres, pastilles numérotées) */
+.t-identification { --theme-color: var(--theme-identification); }
+.t-detection      { --theme-color: var(--theme-detection); }
+.t-control        { --theme-color: var(--theme-control); }
+.theme-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.55em;
+  height: 1.55em;
+  margin-right: 0.35em;
+  border-radius: 50%;
+  background: var(--theme-color, var(--site-prune));
+  color: #fff;
+  font-size: 0.8em;
+  font-weight: 700;
+  vertical-align: 0.12em;
+}
+.research-page section.t-identification > h2,
+.research-page section.t-detection > h2,
+.research-page section.t-control > h2 { color: var(--theme-color); }
+
+/* Figure de la boucle de recherche (SVG inséré dans la page : liens et survol actifs) */
+.research-loop svg { display: block; width: 100%; height: auto; }
+.research-loop-wide { margin: 1.2rem 0 1.5rem; }
+.research-loop a { cursor: pointer; text-decoration: none; }
+.research-loop a text { text-decoration: none; }
+.research-loop a .loop-block { transition: stroke-width 0.15s; }
+.research-loop a:hover .loop-block,
+.research-loop a:focus-visible .loop-block { stroke-width: 4; }
+.research-loop a:hover .loop-label,
+.research-loop a:focus-visible .loop-label { text-decoration: underline; }
+.research-loop a:focus { outline: none; }
+/* Petit écran : la figure garde une taille lisible et défile horizontalement. */
+@media (max-width: 767.98px) {
+  .research-loop-wide { overflow-x: auto; }
+  .research-loop-wide svg { min-width: 640px; }
+}
+/* Pages de thème : les autres thèmes sont estompés dans la figure. */
+.theme-identification .research-loop .loop-theme:not(.t-identification),
+.theme-detection .research-loop .loop-theme:not(.t-detection),
+.theme-control .research-loop .loop-theme:not(.t-control) { opacity: 0.3; }
+.research-loop .loop-theme:hover { opacity: 1; }
+
+/* Pages de thème : titre à la couleur du thème, navigation en bas de page */
+body.theme-identification { --theme-color: var(--theme-identification); }
+body.theme-detection      { --theme-color: var(--theme-detection); }
+body.theme-control        { --theme-color: var(--theme-control); }
+body.theme-page #title-block-header h1.title { color: var(--theme-color); }
+body.theme-page main li { margin-bottom: 0.7rem; }
+.theme-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.6rem 1.5rem;
+  margin-top: 2.5rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--site-filet);
+  font-weight: 600;
+}
+.theme-nav a { text-decoration: none; }
+
+/* Domaine d'application (étiquette après le titre d'une publication choisie) */
+.domain-tag {
+  display: inline-block;
+  padding: 0.05rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75em;
+  font-weight: 600;
+  white-space: nowrap;
+  vertical-align: 0.1em;
+}
+.domain-industry { color: #34495E; background: #E6ECF0; }
+.domain-human    { color: #8A4B0F; background: #FBEEE0; }
+
+/* ---------- Dernières publications (accueil) ---------- */
+.recent-pubs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1.2rem;
+  margin: 0.8rem 0 0.6rem;
+}
+.recent-pub {
+  border-top: 3px solid var(--site-canard);
+  padding-top: 0.6rem;
+}
+.recent-pub-meta { font-size: 0.8em; color: var(--site-canard); font-weight: 600; }
+.recent-pub-title { font-weight: 600; line-height: 1.35; margin: 0.25rem 0; }
+.recent-pub-title a { text-decoration: none; }
+.recent-pub-title a:hover { text-decoration: underline; }
+.recent-pub-venue { font-size: 0.88em; color: #52616B; }
+.more-link { font-weight: 600; text-decoration: none; }
+
+/* ---------- Pages Recherche : illustrations ---------- */
+.axis-figure img { max-height: 260px; width: auto; max-width: 100%; }
+
+/* ---------- Pages Projets et Service : un peu d'air entre les éléments ---------- */
+body.projects-page main li, body.service-page main li { margin-bottom: 0.9rem; }
+body.projects-page main li em, body.service-page main li em { font-size: 0.9em; color: #52616B; }
+
+/* Phrase d'apport sous chaque publication choisie (pages de thème) */
+.contribution { display: inline-block; font-size: 0.92em; color: #52616B; margin-bottom: 0.4rem; }
+
+/* ---------- Page Équipe : rejoindre l'équipe, offres à échéance ---------- */
+.join-us {
+  background: var(--site-fond);
+  border-left: 4px solid var(--site-prune);
+  padding: 0.8rem 1rem;
+  margin: 1rem 0 1.5rem;
+}
+.join-us p:last-child { margin-bottom: 0; }
+.offers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.offer { border: 1px solid var(--site-filet); border-radius: 6px; padding: 0.8rem 1rem; }
+.offer-meta { font-size: 0.8em; color: var(--site-canard); font-weight: 600; }
+.offer-title { font-weight: 600; margin: 0.2rem 0 0.4rem; }
+.offer-text { font-size: 0.92em; color: #52616B; }
+.offer-links { margin-top: 0.5rem; display: flex; gap: 0.8rem; font-size: 0.9em; }
